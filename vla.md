@@ -2,13 +2,852 @@
 
 [← 返回目录](./README.md)
 
-共 361 篇论文 / 361 papers in total
+共 476 篇论文 / 476 papers in total
 
 ---
 
 
-
 ## 测试时自适应、鲁棒性与安全
+
+### [KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms](https://arxiv.org/abs/2612.28003)
+
+**作者**: HyunSeo Jang, Seung-Hyun Kong
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28003)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963)
+
+**作者**: Yichiet Aun, Yu Liang Lai, Juan Meng, Shengbang Zhou, Fan Li, Jing Jie Tan
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17963)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation](https://arxiv.org/abs/2612.28200)
+
+**作者**: Yiding Tian, Yixiang Chen, Shixiong Xu, Changyuan Wen, Hongyuan Yu, Yan Huang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28200)
+
+**代码**: 「代码未公开」
+
+---
+
+### [One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses](https://arxiv.org/abs/2612.28459)
+
+**作者**: Jonathan Brokman, Sindhu Padakandla, Roman Vainshtein
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28459)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)
+
+**作者**: Shuai Shao, Yao Li, Chenxi Li, Yuxuan Xiao, WeiKai Shi, Wuyang Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28606)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032)
+
+**作者**: Juncheng Mu, Chengyu Bai, Longfei Li, Chenxiao Zhang, Youliang Zhang, Shaoting Qiao, Heyuan Yao, Hao Luo, Yucheng Wang, Zhilong Zhang, Guanghao Li, Shanghang Zhang, Boyi Li, Huazhe Xu, Qian Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19032) | [项目主页](https://visual-thought-action-model.github.io/)
+
+**代码**: 「代码未公开」
+
+---
+
+### ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](https://arxiv.org/abs/2612.20742)
+
+**作者**: Amrit Lal Singh, Smarak Kanjilal
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20742)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)
+
+**作者**: Yongjae Shin, Seongmin Kim, Jongseong Chae, Jongeui Park, Jeongwoo Park, Youngchul Sung
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28005)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training](https://arxiv.org/abs/2612.29272)
+
+**作者**: Long Yang, Xiaohang Shi, Xianchi Deng, Chao Wang, Siyu Zhang, Biao Wang, Zhiyu Duan, Ze Yu, Botao Liu, Kangjun Guo, Jie Zhao, Kai Liu, Bin Xie, Tiancai Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29272) | [项目主页](https://dexmal.github.io/dexloop/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Flow Policy Optimization with Steerable Editing](https://arxiv.org/abs/2612.29330)
+
+**作者**: Wenkai Guo, Ziwei Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29330) | [项目主页](https://wkguo.github.io/SFEdit)
+
+**代码**: [GitHub](https://github.com/wkguo/SFEdit_sim)
+
+---
+
+### [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
+
+**作者**: Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang, Yuan Xu, Ziyu Xiong, Jing Wu, Renxue Wan, Bingcheng Peng, Aogelijiang Niyazi, Daizhen Lv, Lianjin Ye, Zhiwen Hou, Bowen Jiang, Kunyu Yu, Guanghui Ren, Xuan Hu, Zhikai Cai, Geng Xi, Wenbo Ding, Maoqing Yao
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29351)
+
+**代码**: 「代码未公开」
+
+---
+
+### [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](https://arxiv.org/abs/2612.29411)
+
+**作者**: Tian Gao, Zhengxu Yan, Anubha Mahajan, Rohan Tan Bhowmik, Joey Hejna, Dorsa Sadigh, Chelsea Finn
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29411)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979)
+
+**作者**: Jiayan Deng, Zhengnan Deng, Peng Xu, Pei Long, Shaohua Wan
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25979) | [项目主页](https://yanyeoo.github.io/)
+
+**代码**: [GitHub](https://github.com/Yanyeoo/SeamPrune)
+
+---
+
+### [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)
+
+**作者**: Feng Jiang, YuAn Wang, Yuntian Wang, Yue Zhang, Shawn Xie, Yu Sun, Yifan Xie, Qian Li, Ruijun Zhang, Siyuan Ma, Xueyu Song, Yunpeng Mei, Yuanqi Yao, Jasper Lu, Zhenhao Shen, Haocheng Wang, Jinzhong Gu, Jiaqi Liang, Ruihai Wu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25745) | [项目主页](https://fffstrong.github.io/Web-VLA/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](https://arxiv.org/abs/2612.25949)
+
+**作者**: Donghyun Shin, Jimin Ryu, Byeonghwi Kim, Yejun Kim, Seongwon Cho, Jonghyun Choi
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25949) | [项目主页](https://donghyun1228.github.io/projects/probe/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825)
+
+**作者**: Yusei Koen, Taiki Miyanishi, Yuta Oshima, Shu Morikuni, Daichi Azuma, Masahiro Suzuki, Yutaka Matsuo
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25825)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2612.25728)
+
+**作者**: Litao Liu, Qi Zhang, Sixu Lin, Yunpeng Qing, Haoran Zhang, Yifan Han, Pengfei Yi, Shaopeng Zhai, Jingjin Yu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25728) | [项目主页](https://ru-arcl.github.io/ADAPT-M/)
+
+**代码**: [GitHub](https://github.com/ru-arcl/ADAPT-M)
+
+---
+
+### [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)
+
+**作者**: Haoyuan Guan, Yue Cao, Haojia Gao, Guanqiu Guo, Bokui Chen, Zhuo Zou, Xueqian Wang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26459)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742)
+
+**作者**: Xingping Chen, Zihao Mo, Yimin Chen, Yu Lu, Zhanghui Kuang, Guanbin Li
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26742) | [项目主页](https://legend717.github.io/astra-guide-vla-website/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856)
+
+**作者**: GigaBrain Team, Angen Ye, Guan Huang, Hengyu Zhong, Kai Liu, Lv Feng, Pengfei Yi, Weijie Ke, Xiaofeng Wang, Xinze Chen, Yang Wang, Yifei Nie, Yun Ye, Zheng Zhu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26856) | [项目主页](https://gigaai.cc/blog/gigabrain-r0)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](https://arxiv.org/abs/2612.27226)
+
+**作者**: Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt, Thang Vu, Charles Ochoa, Rowan McAllister, Igor Vasiljevic, Vitor Guizilini, Junjie Ye, Yue Wang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27226)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data](https://arxiv.org/abs/2612.19892)
+
+**作者**: Renming Huang, Junxi Lai, Cewu Lu, Panpan Cai
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19892) | [项目主页](https://renming-huang.github.io/EgoMINT/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies](https://arxiv.org/abs/2612.26913)
+
+**作者**: Momen Khalil, Julia Duerr, Johannes Hechtl, Philipp Schmitt, Benjamin Busam, Slobodan Ilic
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26913)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Improving Generalist Policies via Contrastive Flow at Test-Time](https://arxiv.org/abs/2612.27445)
+
+**作者**: Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik, Unnat Jain
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27445)
+
+**代码**: [GitHub](https://github.com/dwipddalal/ContrastFlow)
+
+---
+
+### [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524)
+
+**作者**: Zhengcheng Shen, Florian Fleckner, Volodymyr Shcherbyna, Jiaming Wang, Jens Lambrecht, Linh Kästner
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23524)
+
+**代码**: 「代码未公开」
+
+---
+
+### [STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs](https://arxiv.org/abs/2612.23995)
+
+**作者**: Yukun Zuo, Xinyuan Yuan, Wandong Zhang, Kailun Yang, Zhao Chen, Jie Fu
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23995) | [项目主页](https://hnu-zlab.github.io/STAR/)
+
+**代码**: [GitHub](https://github.com/HNU-Zlab/STAR)
+
+---
+
+### [From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation](https://arxiv.org/abs/2612.24082)
+
+**作者**: Zijian Song, Jinyang Xiao, Dianmo Sheng, Jiaze Li, Zhenlong Yuan, Liang Lin, Guangrun Wang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24082)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining](https://arxiv.org/abs/2612.24127)
+
+**作者**: Silong Zhang, Wenyi Tan, Tiancai Wang, Yucheng Zhao
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24127) | [项目主页](https://dexmal.github.io/realtime-vla-turbo/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies](https://arxiv.org/abs/2612.24176)
+
+**作者**: Lei Zhao, Yongsheng Zhao, Ji Ge, Han Gao, Gongxin Yao, Deng Liang, Huimin Chen, Jiayin Deng, Ze'an Liu, Jingyao Tang, Xuanzhang Wen, Baoping Cheng
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24176)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607)
+
+**作者**: Xudong Li, Wenqi Guo, Yingxiang Xu, Xueyuan Wei, Kaiwen Song, Xijie Yang, Junting Dong, Haoyu Guo, Chunhua Shen, Mulin Yu, Tao Lu
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24607)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?](https://arxiv.org/abs/2612.24678)
+
+**作者**: Guodong Du, Wanyu Lin
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24678)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](https://arxiv.org/abs/2612.24820)
+
+**作者**: Guiyi Wu, Zhuzi Cheng, Siyuan Xu
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24820)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](https://arxiv.org/abs/2612.24864)
+
+**作者**: Wenrui Xie, Ziyu Wan, Jialong Li, Davide Tateo, Maj Stenmark, Lin Zhao, Volker Krueger
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24864)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122)
+
+**作者**: Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang, Zihuan Peng, Zanxin Chen, Yuhao Wang, Shengfang Zhai, Zihan Yang, Jiaheng Zhang, Mingyu Ding, Weinan Zhang, Xiaokang Yang, Yao Mu
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25122) | [项目主页](https://scalelab-evolve.github.io/roborsibench.github.io)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](https://arxiv.org/abs/2612.23627)
+
+**作者**: Wenqi Wang, Runze Li, Sergio Arnaud, Yuwen Tan, Yunhan Zhao, Yilin Wang, Franziska Meier, Yuchi Liu, Kate Saenko, Boqing Gong
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23627)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures](https://arxiv.org/abs/2612.24575)
+
+**作者**: Lei Yang, Ziyang Liu, Ziying Song, Lei Ye, Jiangtao Su, Zhuoran Xu, Jian Jin, Zhengxian Chen, Shaoqing Xu, Yulu Gao, Haibao Yu, Yuanpei Chen
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24575) | [项目主页](https://yanglei18.github.io/RoboTouch-Project/)
+
+**代码**: [GitHub](https://github.com/yanglei18/RoboTouch)
+
+---
+
+### [Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning](https://arxiv.org/abs/2612.24804)
+
+**作者**: Zhaolong Shen, Chenyu Su, Xiaopeng Lin, Shijie Lian, Bin Yu, Haipeng Cao, Zishen Zhuang, Cong Huang, Kai Hu, Zhirui Zhang, Kai Chen, Quan Quan
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24804)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving](https://arxiv.org/abs/2612.21471)
+
+**作者**: Dongqian Guo, Yucheng Zhou, Xingtai Gui, Jikai Wang, Wencheng Han, Zhongying Qiu, Jianfei Yang, Jianbing Shen
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21471)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs](https://arxiv.org/abs/2612.21396)
+
+**作者**: Xuyu Fan, Jiaqi Fan, Jiarui Zhang, Xu Li, Yili Fu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21396)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains](https://arxiv.org/abs/2612.21441)
+
+**作者**: Yunpeng Wang, Zhuorui Yao, Zhongze Wu, Hongyan Xu, Yichao Cao, Keke Huang, Shan You, Xiu Su
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21441)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models](https://arxiv.org/abs/2612.21666)
+
+**作者**: Dakai Wang, Shuanghao Bai, Lei Xing, Haoran Zhang, Wanqi Zhou, Yicong He, Badong Chen
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21666)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier](https://arxiv.org/abs/2612.21809)
+
+**作者**: Shengkai Sun, Baobin Zhang, Zonghao Guo, Wanting Li, Zhengtai Xie, Ziming Wang, Wanjin Feng
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21809)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936)
+
+**作者**: Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu, You Wu, Yuanbo Zhao, Chenxi Li, Litian Zhang, Yiming Hei, Lin Shi, Zhiwei Yu, Tian Tian, Huanran Wang, Zheng Liu, Qiwei Ye, Zhongyuan Wang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21936)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178)
+
+**作者**: Peixuan Song, Qingchi Yu, Yezhen Wang, Ruping Chen, Samith Va, He Yin, Bin Qian, Fan Du, Xinrun Xu, Zhe Li, Zhirui Fang, Ziwei Wang, Weijian Deng, Xiu Li
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22178)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2612.22290)
+
+**作者**: Wentao Huang, Jie Liu, Joaquin Vanschoren
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22290)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](https://arxiv.org/abs/2612.22349)
+
+**作者**: Yixuan Li, Huangrui Li, Yongxin Liang, Yuhui Chen, Shengqian Chen, Ziheng Wang, Jian Su, Haoran Li, Dongbin Zhao
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22349) | [项目主页](https://superdexgen-project.pages.dev/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363)
+
+**作者**: Lei Xiong, Zihao Ren, Jinyu Qiu, Shi Lei, Feiyu Chen, Chaofan He, Shuyuan Zhu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22363)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936)
+
+**作者**: Yuanzhe Ni, Zhangzheng Tu, Yao Mu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22936)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)
+
+**作者**: Wenxuan Hu, Zhiguo Zeng
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22954)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Mix and Match: Amplifying Human Demonstrations with Mixed-Embodiment Data](https://arxiv.org/abs/2612.21253)
+
+**作者**: Hanzhang Fang, Omar Rayyan, Erdem Bıyık, Yuchen Cui
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21253) | [项目主页](https://mixed-embodiment.github.io)
+
+**代码**: 「代码未公开」
+
+---
+
+### [REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning](https://arxiv.org/abs/2612.20363)
+
+**作者**: Prajwal Koirala, Mark Campbell
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20363)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation](https://arxiv.org/abs/2612.20459)
+
+**作者**: Zhiwei Yang, Qingda Hu, Ke Wu, Ziheng Qiu, Shanshuai Yuan, Jieru Zhao, Wenchao Ding
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20459) | [项目主页](https://memorydp.github.io/)
+
+**代码**: [GitHub](https://github.com/MemoryDP/MemoryDP)
+
+---
+
+### [One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.21026)
+
+**作者**: Jing Li, Hongyu Qu, Rongxing Ding, Xudong Wang, Lu Jin, Xiangbo Shu, Jinhui Tang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21026)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Which VLAs Learn a Grasp That Transfers to New Object Positions?](https://arxiv.org/abs/2612.21161)
+
+**作者**: Zhengcheng Shen, Florian Fleckner, Jiaming Wang, Van Minh Do, Volodymyr Shcherbyna, Huajian Zeng, Jens Lambrecht, Linh Kastner
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21161)
+
+**代码**: 「代码未公开」
+
+---
+
+### [AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement](https://arxiv.org/abs/2612.20857)
+
+**作者**: Xikang Guan, Yanqi Bao, Peiyang Wang, Zhengqing Chen, Jing Huo
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20857) | [项目主页](https://xxkkxxx.github.io/AVATAR-Project/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization](https://arxiv.org/abs/2612.20995)
+
+**作者**: Wonjun Jo, Nam Hyeon-Woo, Yohan Park, Hyunwoo Ha, Tae-Hyun Oh
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20995) | [项目主页](https://bafr-robot.github.io/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes](https://arxiv.org/abs/2612.20880)
+
+**作者**: Zhiyu Li, Pengfei Chen, Kaiwen Duan, Lingxi Xie, Jiannan Ge, Xinyue Huo, Dianmo Sheng, Qi Chu, Tao Gong, Nenghai Yu, Qi Tian
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20880)
+
+**代码**: [GitHub](https://github.com/Linzeyin/RoboClutter)
+
+---
+
+### [Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination](https://arxiv.org/abs/2612.19693)
+
+**作者**: Jiaying Tang, Yuhui Duan, Ning Mei, Yuntian Wang, Chunzheng Li, Zesheng Jia, Jin Wang, Siao Liu
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19693)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](https://arxiv.org/abs/2612.19798)
+
+**作者**: Yu-Jung Lin, Yi-Lun Lin, Chi-Pin Huang, Yu-Chiang Frank Wang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19798)
+
+**代码**: 「代码未公开」
+
+---
+
+### [FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects](https://arxiv.org/abs/2612.19799)
+
+**作者**: Denys Iliash, Weikun Peng, Qirui Wu, Sicheng He, Unnat Jain, Rao Fu, Manolis Savva, Angel X. Chang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19799) | [项目主页](https://3dlg-hcvc.github.io/fulldexart/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation](https://arxiv.org/abs/2612.19876)
+
+**作者**: Junqi Yang, Dongping Chen
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19876)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](https://arxiv.org/abs/2612.19947)
+
+**作者**: Zerui Yang, Quan Xue, Weikang Guo, Haolin Ruan, Chaorui Zhang, Xiyuan Wang, Xueyan Niu, Guangcheng Song, Weixi Zhang, Wei Han, Bo Bai
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19947)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Understanding Active Perception in MLLM-Based Robot Policies](https://arxiv.org/abs/2612.20083)
+
+**作者**: Sohyun An, Tong Xie, Cho-Jui Hsieh
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20083)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.17896)
+
+**作者**: Amaia Cardiel, Monika Wysoczańska, Sara Meziane, Ellington Kirby, Éloi Zablocki, Elias Ramzi, Eric Gaussier
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17896)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations](https://arxiv.org/abs/2612.18383)
+
+**作者**: Xinghua Guo, Tianxiao Bao, Xinrong Zheng, Mengyuan Zhang, Shibo He
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18383)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](https://arxiv.org/abs/2612.17870)
+
+**作者**: Deng Liang, Jiayin Deng, Gongxin Yao, Ji Ge, Yongsheng Zhao, Ziyi Yang, Han Gao, Lei Zhao, Baoping Cheng
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17870)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training](https://arxiv.org/abs/2612.18062)
+
+**作者**: Fuqiang Zhao, Wenjun Zhu, Qian Liu
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18062)
+
+**代码**: [GitHub](https://github.com/wmtlab/DexGS)
+
+---
+
+### [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396)
+
+**作者**: Sheng Yin, Rui Li, Jiabao Tang, Yingzhu Wang, Hanfang Liang, Qingyao Xu, Zibo Zhou, Jiayue Du, Weixin Li, Yue Hu, Yunhong Wang, Siheng Chen
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18396) | [项目主页](https://shengyin1224.github.io/sigma0-humanoid/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer](https://arxiv.org/abs/2612.17795)
+
+**作者**: Jack Goler, Austin Patel, Chuer Pan, Shuran Song
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17795) | [项目主页](https://umi2umi.github.io)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics](https://arxiv.org/abs/2612.19325)
+
+**作者**: Sameer Shah
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19325)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072)
 
@@ -137,6 +976,18 @@
 **日期**: 2026-12-10
 
 **链接**: [PDF](https://arxiv.org/pdf/2612.15996)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LAXE: Learning a Unified Latent Action Space across Embodiments](https://arxiv.org/abs/2612.17745)
+
+**作者**: Xinxuan Lu, Zhe Wang, Shanlin Sun, Yuanhao Zhai, Wenyi Wu, Mengmeng Xu, Wei Liu, Charless Fowlkes
+
+**日期**: 2026-12-10
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17745)
 
 **代码**: 「代码未公开」
 
@@ -2263,6 +3114,30 @@
 
 ## 长程规划、意图与交互工具
 
+### [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314)
+
+**作者**: Ming Liu, Liwen Wang, Yunbei Zhang, Jingru Cheng, Huiyuan Chen, Wensheng Zhang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19314)
+
+**代码**: 「代码未公开」
+
+---
+
+### [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](https://arxiv.org/abs/2612.18131)
+
+**作者**: Yeyi Guan, Jihong Wang, Jiawei Tian, Ran Chen, Cheng Zhang, Wei Fang, Xingyu Lou, Jun Wang, Guangping Fu, Xin Liao, Jiangtao Luo, Longhua Mai, Yalong Song, Malin Wang, Jia Wu, Dun Zeng, Chao Zhu
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18131)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706)
 
 **作者**: Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Yangang Ren, Boyu Ma, Ziwei Liu, Chen Lv
@@ -2270,6 +3145,18 @@
 **日期**: 2026-12-10
 
 **链接**: [PDF](https://arxiv.org/pdf/2612.16706)
+
+**代码**: 「代码未公开」
+
+---
+
+### [NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation](https://arxiv.org/abs/2612.17748)
+
+**作者**: Jiahe Cao, Qiang Liu
+
+**日期**: 2026-12-10
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17748)
 
 **代码**: 「代码未公开」
 
@@ -2912,6 +3799,78 @@
 
 ## 规模、效率与策略架构
 
+### [Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies](https://arxiv.org/abs/2612.27871)
+
+**作者**: Zesen Wang, Ruixiao Zhu, Wei Chen, Ruihao Xiao, Xinhai Sun
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27871)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082)
+
+**作者**: Whoi Ree Ha, Tackgeun You, Hwasup Lim
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28082)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/abs/2612.27229)
+
+**作者**: Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu, Chuang Gan
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27229) | [项目主页](https://orangesodahub.github.io/Cardea/)
+
+**代码**: [GitHub](https://github.com/UMass-Embodied-AGI/Cardea)
+
+---
+
+### [GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](https://arxiv.org/abs/2612.21757)
+
+**作者**: Iok Tong Lei, Ying Jie Yap, Zhidong Deng
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21757)
+
+**代码**: 「代码未公开」
+
+---
+
+### [BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End](https://arxiv.org/abs/2612.23092)
+
+**作者**: Sangram Rout
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23092)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Stage-Wise Deterministic Inference for Vision-Language-Action Models](https://arxiv.org/abs/2612.20552)
+
+**作者**: Zhenyuan Zhou, Ao Zhou, Shiju Zhao, Yihan Xiao, Maocheng Zuo, Can Cheng, Zhe Wang, Xiaozheng Shen, Jianlei Yang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20552)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](https://arxiv.org/abs/2612.16444)
 
 **作者**: Shenli Zheng, Yu Zhong, Jiacheng Yang, Rongyu Zhang, Zhou Fang, Enyu Li, Peiwen Lin, Chuang Wang, Yuan Du, Yijiang Liu, Li Du
@@ -3373,6 +4332,414 @@
 
 ## 数据基准、接触感知与全身操作
 
+### [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)
+
+**作者**: Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao, Junyi Hu, Zhenxiong Tan, Weihao Yu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29037)
+
+**代码**: [GitHub](https://github.com/iPPLab/DirectAct)
+
+---
+
+### [RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks](https://arxiv.org/abs/2612.26252)
+
+**作者**: Kai Ye, Songyang Ding, Hongru Zhang, Zewei Ye, Chengyang Dong, Kai Wang, Yanzhi Hua, Songyuan Wu, Jihai Xu, Jie Zhao, Bo Zhao
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26252)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344)
+
+**作者**: Wenhui Huang, Tianyu Li, Yuman Gao, Daoyuan Zhu, Jianfei Yang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28344)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation](https://arxiv.org/abs/2612.28667)
+
+**作者**: Nilay Kushawaha, Carlo Alessi, Satvik Sharma, Lorenzo Natale, Egidio Falotico, Fares Abu Dakka
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28667)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333)
+
+**作者**: Ziqian Wang, Haoyang Wu, Fan Yang, Dmitry Berenson
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29333)
+
+**代码**: 「代码未公开」
+
+---
+
+### [A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079)
+
+**作者**: Jung Min Lee, Kyuhwan Shim, Dowon Kim, Jisung Kim, Sihaeng Lee, Seung Hwan Kim, Jinhyung Kim, Jungwoo Lee
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18079)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation](https://arxiv.org/abs/2612.27965)
+
+**作者**: Wenhao Li, Yurong Liu, Kai Kang, Yilong Yin, Liqiang Nie
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27965)
+
+**代码**: [GitHub](https://github.com/peacelwh/robosyn_team_submission)
+
+---
+
+### [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](https://arxiv.org/abs/2612.28978)
+
+**作者**: Linqi Han, Yifu Yuan, Yaoting Huang, Shuoheng Zhang, Xianze Yao, Jiarui He, Chengwen Li, Pengyi Li, Hongyao Tang, Yan Zheng, Jianye Hao
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28978)
+
+**代码**: [GitHub](https://github.com/Linqi-Han/ForceLab)
+
+---
+
+### [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)
+
+**作者**: Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, Baodong Wu, Quanlu Zhang, Boxun Li, Wenbo Ding, Yu Wang, Feng Gao, Chao Yu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18627)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945)
+
+**作者**: Jinhyung Kim, Dowon Kim, Jung Min Lee, Gunhee Lee, Hyunmin Lee, Jisung Kim, Sihaeng Lee, Seung Hwan Kim
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25945)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982)
+
+**作者**: Xiangyu Chen, Chuhao Zhou, Jiaxiao Shi, Yuxuan Hu, Yue Yang, Jianfei Yang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25982)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)
+
+**作者**: Zhonghao Yan, Hao Chen, Nuowei Han, Di Wu, Xuheng Zhang, Odin Zhang, Peng Jia, Pheng-Ann Heng
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26675) | [项目主页](https://zzzyzh.github.io/reopd.github.io/)
+
+**代码**: [GitHub](https://github.com/zzzyzh/ReOPD)
+
+---
+
+### [EffectVLA: Grounding Action Representations through Effect Prediction](https://arxiv.org/abs/2612.25986)
+
+**作者**: Menglin Zou, Zhirui Sun, Qin Wan, Xuetao Xing, Huaxia Xia
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25986)
+
+**代码**: 「代码未公开」
+
+---
+
+### [FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies](https://arxiv.org/abs/2612.25992)
+
+**作者**: Yuefeng Shi, Han Dong, Ran Zhao, Yichao Zhu, Zhi Lu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25992)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](https://arxiv.org/abs/2612.23894)
+
+**作者**: Woo-Jin Wang, Eun-Sol Park, Seong-Jun Kim, Su-Min Kim, Yong-Goo Shin
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23894)
+
+**代码**: [GitHub](https://github.com/KU-AIVS/SIFT-VLA)
+
+---
+
+### [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](https://arxiv.org/abs/2612.21677)
+
+**作者**: Yiyuan Yang, Guodong Long, Xiangpeng Yang, Dikai Liu, Qinghua Lu, Jing Jiang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21677)
+
+**代码**: 「代码未公开」
+
+---
+
+### [KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer](https://arxiv.org/abs/2612.22208)
+
+**作者**: Bing Huang, Xin Deng, Liulong Ma, Yunfan Fu, Bo Li, Yu Zhu, Yusheng Mu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22208)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](https://arxiv.org/abs/2612.17541)
+
+**作者**: Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17541) | [项目主页](https://worv-ai.github.io/collaparte/)
+
+**代码**: [GitHub](https://github.com/worv-ai/collaparte)
+
+---
+
+### [TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning](https://arxiv.org/abs/2612.21340)
+
+**作者**: Le Xu, Mingqi Yuan, Jiayu Chen
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21340)
+
+**代码**: [GitHub](https://github.com/Agentic-Intelligence-Lab/TATE)
+
+---
+
+### [SG-Drift: Training-Time Action Refinement for One-Step Visuomotor Policies](https://arxiv.org/abs/2612.21461)
+
+**作者**: Lang Gao, Jiaying Tang, Jin Wang, Siao Liu, Yuhui Duan, Wei Gao
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21461)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models](https://arxiv.org/abs/2612.21649)
+
+**作者**: Wenxuan Wang, Wenhao He, Congqi Cao, Xuelin Qian
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21649)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658)
+
+**作者**: Shouwang Huang, Zihui Zhang, Jinxi Li, Hao Li, Yafei Yang, Peng Yun, Jianan Wang, Bo Yang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22658) | [项目主页](https://vlar-group.github.io/ScaleMore.html)
+
+**代码**: 「代码未公开」
+
+---
+
+### [What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](https://arxiv.org/abs/2612.23105)
+
+**作者**: Shuai Liu, Jiawei Gu, Li Siyao, Lingdong Kong, Jingkang Yang, Ziwei Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23105) | [项目主页](https://choiszt.github.io/context-for-vla)
+
+**代码**: [GitHub](https://github.com/choiszt/context-for-vla)
+
+---
+
+### [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185)
+
+**作者**: Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan, XiaoKang Yang, Feng Yang, Lei Xu, Xinping Guan, Yao Mu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23185) | [项目主页](https://swjthedad.github.io/hmh/)
+
+**代码**: [GitHub](https://github.com/swjTheDad/HMH)
+
+---
+
+### [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040)
+
+**作者**: Heeseok Jung, Soo-Kyoung Sohn, Minjae Won, Kun Hoon Kim, Eun-Sol Kim
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18040)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DexMem: Powering Dexterity with Visual and Tactile Memory](https://arxiv.org/abs/2612.21537)
+
+**作者**: Haiyang Sun, Haoxiao Wang, Junming Chen, Jingkun Yi, Minrui Huang, Wenyou Yi, Tianle Liang, Hao Chen, Zhou Zhao
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21537)
+
+**代码**: 「代码未公开」
+
+---
+
+### [FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](https://arxiv.org/abs/2612.22655)
+
+**作者**: Yaxuan Wang, Zeming Li, Ruizi Yu, Yaoming Li, Yangyujia Wang, BoWen Ye, Ruiqi Ma, Wenming Zhou, Tong Yang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22655)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding](https://arxiv.org/abs/2612.21044)
+
+**作者**: Haozhe Wang, Jintao Cheng, Yipu Zhang, Shiyang Chen, Bohan Guo, Jianyuan Ni, Xiaoyu Tang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21044)
+
+**代码**: 「代码未公开」
+
+---
+
+### [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](https://arxiv.org/abs/2612.19715)
+
+**作者**: Xingyu Liu, Xinqi Chen, Yipu Zhang, Jiawei Liang, Zhaohui Chen, Jiang Xu, Wei Zhang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19715)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531)
+
+**作者**: Current Robotics Research Team, Yaxuan Li, Yefei Chen, Zhongyi Zhou, Yu Chen, Chenguang Cui, Jinming Li, Junjie Wen, Yichen Zhu
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19531) | [项目主页](https://current-robotics.com/currentdojo)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](https://arxiv.org/abs/2612.19612)
+
+**作者**: Jingzhou You, Cong Wan, Renbin Zhu, SongLin Dong, Zeyu Guo, Zeyang Zhao, Zhiheng Ma, Xinyuan Chang, Lin Peng, Jizhou Han, Qiang Wang, Chenfei Xu, Yihong Gong
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19612)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Beyond Task Success in Language-Conditioned Robotics](https://arxiv.org/abs/2612.18169)
+
+**作者**: Margareta A. Kulcsar, Ege Gursoy, Raffaella Bernardi, Alessandro Suglia, Stefania Bracci, Joao Cavalcanti Santos, Vincent Bonnet, Ludovic Righetti, Nicolas Mansard
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18169)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](https://arxiv.org/abs/2612.18819)
+
+**作者**: Gilbert Tanner, Matthias Heyrman, Mayank Mittal, Shengzhi Wang, Marco Hutter
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18819) | [项目主页](https://leggedrobotics.github.io/dexanchor/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Action-Free Spatial Supervision Boosts Hand-Eye Generalization](https://arxiv.org/abs/2612.19323)
+
+**作者**: Yingrui Huang, Jiaguo Tian, Junkai Yang, Bingyi Kang, Minghuan Liu
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19323)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation](https://arxiv.org/abs/2612.16579)
 
 **作者**: Wolin Liang, Yirui Yuan, Chenxu Zhang, Zhoutou Liu, Yang Gao, Zhanpeng Jin
@@ -3392,6 +4759,18 @@
 **日期**: 2026-12-10
 
 **链接**: [PDF](https://arxiv.org/pdf/2612.16207) | [项目主页](https://nangongyeee.github.io/Emelia/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Rethinking Exploration in Online RL with Diffusion-Based Robot Policies](https://arxiv.org/abs/2612.17766)
+
+**作者**: Zeeshan Khan, Javier Alejandro Lopetegui Gonzalez, Paul Pacaud, Shizhe Chen, Cordelia Schmid
+
+**日期**: 2026-12-10
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17766) | [项目主页](https://zeeshank95.github.io/pacegrpo/)
 
 **代码**: 「代码未公开」
 

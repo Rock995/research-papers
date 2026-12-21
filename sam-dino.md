@@ -2,13 +2,60 @@
 
 [← 返回目录](./README.md)
 
-共 35 篇论文 / 35 papers in total
+共 49 篇论文 / 49 papers in total
 
 ---
 
 
-
 ## 可提示分割与基础特征迁移
+
+### [Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation](https://arxiv.org/abs/2612.29075)
+
+**作者**: Qi Song, Yingjie Lu, Ziyuan Luo, Ka Chun Cheung, Simon See, Renjie Wan
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29075)
+
+**代码**: [GitHub](https://github.com/qsong2001/robuter-sam)
+
+---
+
+### [Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](https://arxiv.org/abs/2612.26909)
+
+**作者**: Qihang Chen, Tengjie Li, Hongwei Lu, Shikui Tu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26909)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2](https://arxiv.org/abs/2612.23786)
+
+**作者**: Kexin Bao, Zhongqi Wang, Jie Zhang, Shiguang Shan, Xilin Chen
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23786)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection](https://arxiv.org/abs/2612.18055)
+
+**作者**: Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18055)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization](https://arxiv.org/abs/2612.14860)
 
@@ -259,6 +306,30 @@
 
 ## JEPA 与视频动力学表示
 
+### [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](https://arxiv.org/abs/2612.26987)
+
+**作者**: Tianhao Chen
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26987)
+
+**代码**: [GitHub](https://github.com/jsmy-CTH/why-jepa-can-fail)
+
+---
+
+### [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](https://arxiv.org/abs/2612.18975)
+
+**作者**: Vishal Das, Vivek Khetan
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18975)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [Learning to Act from Unified Visual Experience](https://arxiv.org/abs/2612.13253)
 
 **作者**: Bo Yue, Wenlve Zhou, Hengyan Liu, Ruixiang Wang, Yongyi Su, Guanren Qiao, Shuliang He, Wei Gao, Xiaofen Xing, Guiliang Liu, Kui Jia
@@ -311,6 +382,102 @@
 
 
 ## DINO / 自监督与机器人物体表示
+
+### [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184)
+
+**作者**: Amirmohammad Montazeri, L. Minh Dang, Hyeonjoon Moon
+
+**日期**: 2026-12-18
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24184)
+
+**代码**: [GitHub](https://github.com/EmirMontazeri/LoRA-DINO)
+
+---
+
+### [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](https://arxiv.org/abs/2612.29421)
+
+**作者**: Tommaso Galliena, Austin T. Wang, Angel X. Chang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29421) | [项目主页](https://3dlg-hcvc.github.io/atom/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Action-Conditioned Visual Prediction on a Product of Spheres](https://arxiv.org/abs/2612.27858)
+
+**作者**: Youyan Chen, Hangxin Chen
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27858)
+
+**代码**: [GitHub](https://github.com/yooooo00/product-sphere-prediction)
+
+---
+
+### [ToMATOS: Tokens Meaningfully Aligned to Object Semantics](https://arxiv.org/abs/2612.24770)
+
+**作者**: Shubham Dokania, Nhi Pham, Philipp Slusallek, Bernt Schiele, Jonas Fischer
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24770)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation](https://arxiv.org/abs/2612.25124)
+
+**作者**: Kevin Sheridan, Andrea Cohen, True Price, Akash Bapat, Luc Oth
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25124) | [项目主页](https://facebookresearch.github.io/r2r/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks](https://arxiv.org/abs/2612.23452)
+
+**作者**: Chinedu Nwoye, Alejandra Perez, Anita Rau, Jingpei Lu, Zhuohong He, Adam Schmidt, Muhammad Abdullah Jamal, Omid Mohareri
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23452)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145)
+
+**作者**: Francesco Gentile, Francesco Tonini, Massimiliano Mancini, Lorenzo Vaquero, Elisa Ricci
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22145) | [项目主页](https://frangente.github.io/LoCUS)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders](https://arxiv.org/abs/2612.18818)
+
+**作者**: Vidit Bhatnagar, Jayanta Basak, Debashis Guha
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18818)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824)
 
