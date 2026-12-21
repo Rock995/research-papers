@@ -2,10 +2,9 @@
 
 [← 返回目录](./README.md)
 
-共 73 篇论文 / 73 papers in total
+共 93 篇论文 / 93 papers in total
 
 ---
-
 
 
 ## 端到端规划、推理与在线改进
@@ -372,6 +371,30 @@
 
 ## 视觉惯性定位与稠密建图
 
+### [Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals](https://arxiv.org/abs/2612.28500)
+
+**作者**: Mohammad Mahdi Bejani
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28500)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry](https://arxiv.org/abs/2612.20706)
+
+**作者**: Yangfan Xu, Jun Mao, Tianci Liu, Xiaofeng He, Wenqi Wu, Lilian Zhang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20706)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts](https://arxiv.org/abs/2612.15289)
 
 **作者**: Klara Reichard, Nikolas Brasch, Nassir Navab, Federico Tombari
@@ -424,6 +447,186 @@
 
 ## 感知检测、数据与驾驶员注意
 
+### [EMCoP: Efficient Multi-Task Cooperative Perception](https://arxiv.org/abs/2612.29142)
+
+**作者**: Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy, Amit Roy-Chowdhury
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29142)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking](https://arxiv.org/abs/2612.28607)
+
+**作者**: Theo Zimmermann, Markus Käppeler, Abhinav Valada
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28607) | [项目主页](https://focusformer3d.cs.uni-freiburg.de)
+
+**代码**: 「代码未公开」
+
+---
+
+### [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057)
+
+**作者**: Thang-Anh-Quan Nguyen, Fusang Wang, Nathan Piasco, Luis Roldão, Moussab Bennehar, Dzmitry Tsishkou, Laurent Caraffa, Fabien Moutarde, Jean-Philippe Tarel, Roland Brémond
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29057)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043)
+
+**作者**: Jihed Dachraoui, Anass El Moudni, Elsa Planterose, Sébastien Kramm, Hind Laghmara, Fabio Morbidi, Rémi Boutteau
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26043) | [项目主页](https://litis-spectra.univ-rouen.fr/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LidarCity: LiDAR Simulation in a Procedurally Generated World](https://arxiv.org/abs/2612.27206)
+
+**作者**: Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova, Daniil Baryshev, Maksim Petukhov, Boris Kovalenko, Vlas Zyrianov
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27206) | [项目主页](https://zyrianov.org/lidarcity)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception](https://arxiv.org/abs/2612.24207)
+
+**作者**: Junhyung Kim, Mingu Kang, YunSeok Choi
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24207) | [项目主页](https://bellissimo-ai.github.io/DRUM-page/)
+
+**代码**: [GitHub](https://github.com/Bellissimo-AI/DRUM)
+
+---
+
+### [LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation](https://arxiv.org/abs/2612.24727)
+
+**作者**: Juan Luis Hortelano, Victor Jiménez-Bermejo, Jorge Villagra
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24727)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments](https://arxiv.org/abs/2612.25559)
+
+**作者**: Ahmad Mohammadi, Vahid Hemmati, Parham Kebria, Frederick Owusu-Ambrose, Ali Karimoddini, Abdollah Homaifar, Edward Tunstel
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25559)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection](https://arxiv.org/abs/2612.21097)
+
+**作者**: Wooseong Jeong, Yujeong Chae, Kuk-Jin Yoon
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21097)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Intelligent Driver Monitoring During Automation Supervision: Driver-Specific Gaze Modeling and Probabilistic Deviation Detection](https://arxiv.org/abs/2612.20986)
+
+**作者**: Jaeyoon Kim, Junmin Wang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20986)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Looking Again at Monocular 3D Detection: A Controlled Study of Test-Time Augmentation](https://arxiv.org/abs/2612.19701)
+
+**作者**: Jiashu Yang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19701)
+
+**代码**: 「代码未公开」
+
+---
+
+### [M2Gaze: Multi-Occupant 3D Gaze Target Estimation Across Cabin and Road Views](https://arxiv.org/abs/2612.20092)
+
+**作者**: Zixin Ma, Chengqing Bu, Mengxue Qu, Yan Fang, Yuyao Huang, Shijun Li, Yixin Yang, Yao Zhao, Yunchao Wei
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20092) | [项目主页](https://zixin-ma.github.io/M2Gaze/)
+
+**代码**: [GitHub](https://github.com/Zixin-Ma/M2Gaze)
+
+---
+
+### [Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection](https://arxiv.org/abs/2612.23065)
+
+**作者**: Xiang Jia, Zhicheng Xu, Jiangdong Xia, Aizierjiang Aiersilan
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23065)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](https://arxiv.org/abs/2612.18840)
+
+**作者**: Pujith Kachana, Samuel Li, Juan Jose Tarrio, Zhengqing Wang, Flavian Pegado, Jiezhi Yang, Thomas Kollar, Prajwal Chidananda, Saurabh Nair, Yasutaka Furukawa, Matthew Brown
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18840)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding](https://arxiv.org/abs/2612.18889)
+
+**作者**: Louis Geist, Elliot Vincent, Mohamed Ali Chebbi, Anatol Garioud, Nicolas Gonthier, Sébastien Giordano, Nicolas David, Jan Dirk Wegner, Loic Landrieu, Damien Robert
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18889) | [项目主页](https://louisgeist.github.io/malibu)
+
+**代码**: [GitHub](https://github.com/LouisGeist/Malibu3D)
+
+---
+
 ### [SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving](https://arxiv.org/abs/2612.16599)
 
 **作者**: Stefan Orf, Oliver Conder, Sven Ochs, Marc René Zofka, J. Marius Zöllner
@@ -431,6 +634,18 @@
 **日期**: 2026-12-10
 
 **链接**: [PDF](https://arxiv.org/pdf/2612.16599)
+
+**代码**: 「代码未公开」
+
+---
+
+### [AnnoAnything3D: Automatically Annotate Anything, Anywhere in 3D](https://arxiv.org/abs/2612.17715)
+
+**作者**: Lei Wan, Yijie Zhang, Zeyun Zhong, Cris Cyrus, Jürgen Beyerer, Hannan Ejaz Keen, Alexey Vinel
+
+**日期**: 2026-12-10
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17715)
 
 **代码**: 「代码未公开」
 
@@ -921,4 +1136,28 @@
 **链接**: [PDF](https://arxiv.org/pdf/2611.25604)
 
 **代码**: 「代码未公开」
+---
+
+### [Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM](https://arxiv.org/abs/2612.25196)
+
+**作者**: Dara Molloy, Wonju Lee, David Adley, Petar Trslic, Onias Castelo, Conor Ferguson, Hesam Rabeti
+
+**日期**: 2026-10-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25196)
+
+**代码**: 「代码未公开」
+
+---
+
+### [K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving](https://arxiv.org/abs/2612.25174)
+
+**作者**: Dong-Hee Paek, Seung-Hyun Song, Woong-Chan Byun, Seung-Hyun Kong
+
+**日期**: 2026-10-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25174)
+
+**代码**: 「代码未公开」
+
 ---

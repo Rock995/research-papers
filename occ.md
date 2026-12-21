@@ -2,13 +2,24 @@
 
 [← 返回目录](./README.md)
 
-共 23 篇论文 / 23 papers in total
+共 28 篇论文 / 28 papers in total
 
 ---
 
 
-
 ## 占用世界模型与动态预报
+
+### [Plann3r: Predicting Planning Costs Grounded in 3D](https://arxiv.org/abs/2612.24826)
+
+**作者**: Aditya Vadali, Krish Pandya, Vansh Garg, Nishant Chandna, Dustin Craggs, Feras Dayoub, Madhava Krishna, Sourav Garg
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24826) | [项目主页](https://plann3r.github.io/)
+
+**代码**: [GitHub](https://github.com/MostlyKIGuess/plann3r-code)
+
+---
 
 ### [D2-OGM: Dual-Domain Occupancy Grid Mapping](https://arxiv.org/abs/2612.10783)
 
@@ -171,6 +182,54 @@
 
 
 ## 占用估计、不确定性与轻量化
+
+### [STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation](https://arxiv.org/abs/2612.27906)
+
+**作者**: Sagun Singh Shrestha, Saimunur Rahman, Peyman Moghadam
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27906)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376)
+
+**作者**: Hongjung Lee, Jaewon Lee, Jihong Park, Jeongwoo Oh, Songhwai Oh
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26376)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction](https://arxiv.org/abs/2612.21626)
+
+**作者**: Geunju Baek, Geonho Bang, Dongyoung Lee, Eunho Lee, Wonjun Jeong, Jun Won Choi
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21626)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes](https://arxiv.org/abs/2612.18211)
+
+**作者**: Yanheng Wen, Jing Yang, Yuehai Chen, Yuewen Liu, Badong Chen, Shaoyi Du
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18211)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding](https://arxiv.org/abs/2612.16394)
 

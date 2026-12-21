@@ -2,13 +2,300 @@
 
 [← 返回目录](./README.md)
 
-共 257 篇论文 / 257 papers in total
+共 324 篇论文 / 324 papers in total
 
 ---
 
 
-
 ## 前馈重建与稀疏注意力
+
+### [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724)
+
+**作者**: Jinshen Zhang, Tianhao Zhao, Hang Long, Huipeng Guo, Wenbing Li, Qi Zhang, Zikai Song, Kaicheng Yu, Yuteng Ye, Wei Yang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28724)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images](https://arxiv.org/abs/2612.29443)
+
+**作者**: Jameel Hassan, Vishal M. Patel
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29443)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction](https://arxiv.org/abs/2612.28162)
+
+**作者**: Wenjie Wang, Wenbo Zhang, Yunzhi Zhuge, Ping Hu, Dong Wang, Lu Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28162)
+
+**代码**: [GitHub](https://github.com/awwwja/Aero3R)
+
+---
+
+### [SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps](https://arxiv.org/abs/2612.28188)
+
+**作者**: Jingfeng Wang, Ganchao Liu, Zikang Yang, Cheng Bi, Dandan Ma
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28188)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885)
+
+**作者**: Hengyi Wang, Leonard Bruns, Axel Barroso-Laguna, Alan Savio Paul, Shuai Chen, Tommaso Cavallari, Victor Adrian Prisacariu, Eric Brachmann
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28885) | [项目主页](https://nianticspatial.github.io/mom)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849)
+
+**作者**: Haolong Li, Joerg Stueckler
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26849) | [项目主页](https://embodiedvision.github.io/lore/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153)
+
+**作者**: Junyu Xie, Tengda Han, Viorica Pătrăucean, Maks Ovsjanikov
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27153)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MVSPro: Multi-View Stereo with Probability Volume Diffusion](https://arxiv.org/abs/2612.25898)
+
+**作者**: Rui Yang, Jianfei Jiang, Qiankun Liu, Huimin Ma
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25898)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/abs/2612.25705)
+
+**作者**: Justin Yue, Anatulya Nandi, Neda Farahmandi, Stanley Lew, Xiang Chen, Jiasi Chen, Srikanth V. Krishnamurthy, Hang Qiu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25705)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation](https://arxiv.org/abs/2612.26339)
+
+**作者**: Jinrang Jia, Yifeng Shi, Zhenjia Li, Mingwei Xing, Xinliang Wang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26339)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577)
+
+**作者**: Yibin Zhao, Yihan Pan, Wenli Yang, Jun Nan, Jianjun Yi, Fei Ren
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23577)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.23658)
+
+**作者**: Jing Gao, Wei Wang, Yao Zhao
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23658)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](https://arxiv.org/abs/2612.18122)
+
+**作者**: Kaimin Liao, Luchao Wang, Jing Feng, Zhe Wang, Wei Lin, Yaohua Tang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18122)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction](https://arxiv.org/abs/2612.24299)
+
+**作者**: Zhelun Shen, Junpeng Jing, Shangchen Zhou, Jiankang Deng
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24299) | [项目主页](https://countrng.github.io/)
+
+**代码**: [GitHub](https://github.com/gallenszl/CountRnG)
+
+---
+
+### [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760)
+
+**作者**: Jinnyeong Kim, Yonghee Oh, Hoon-Gyu Chung, Seung-Hwan Baek
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23760)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CROSS 2: Multi-Session Mapping with Change-Robust Relocalization](https://arxiv.org/abs/2612.23926)
+
+**作者**: Jiaming Wang, Jizhuo Chen, Zhiwei Xue, Volodymyr Shcherbyna, Linh Kästner, Harold Soh
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23926) | [项目主页](https://jiaming.im/CROSS/)
+
+**代码**: [GitHub](https://github.com/jiaming-ai/CROSS)
+
+---
+
+### [Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery](https://arxiv.org/abs/2612.24119)
+
+**作者**: Liyuan Lou, Zhe Shen, Yifei Yu, Tengfei Wang, Chao Pang, Xin Wang, Zongqian Zhan
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24119) | [项目主页](https://louliyuan.github.io/Magnifier3R/)
+
+**代码**: [GitHub](https://github.com/louliyuan/Magnifier3R)
+
+---
+
+### [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](https://arxiv.org/abs/2612.21270)
+
+**作者**: Badrinath Singhal, Srihari K G, Ankit Dhiman, Venkatesh Babu Radhakrishnan
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21270) | [项目主页](https://badrinaths.github.io/SensitiveSplat/)
+
+**代码**: [GitHub](https://github.com/BadrinathS/SensitiveSplat_Code)
+
+---
+
+### [GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](https://arxiv.org/abs/2612.22925)
+
+**作者**: Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22925) | [项目主页](https://gen-map.github.io/)
+
+**代码**: [GitHub](https://github.com/szqwu/GenMap)
+
+---
+
+### [GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction](https://arxiv.org/abs/2612.22227)
+
+**作者**: Qianliang Wu, Yaqing Ding, Guangwei Gao, Weiping Ding, Jianjun Qian
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22227)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828)
+
+**作者**: Mahmoud Chick Zaouali, Todd Charter, Homayoun Najjaran
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17828)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Edge-based Pose Optimization for 3D Foundation Models Revisited](https://arxiv.org/abs/2612.18375)
+
+**作者**: Mattia D'Urso, Leonardo Monchieri, Francesco Di Sario, Linfei Pan, Daniel Barath, Marc Pollefeys, Friedrich Fraundorfer
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18375)
+
+**代码**: [GitHub](https://github.com/mattiadurso/EPO)
+
+---
+
+### [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922)
+
+**作者**: Siqi Tan, Jan Quenzel, Benjamin Aaron Snowdon, Yuhao Zhang, Dongjiao He, Daniele De Martini, Maurice Fallon
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17922) | [项目主页](https://ori-drs.github.io/SAGE-Map)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction](https://arxiv.org/abs/2612.17945)
+
+**作者**: Wentao Sun, Yiping Chen, Jingxiang Li, Lingfei Ma, John S. Zelek, Jonathan Li
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17945)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335)
 
@@ -1132,6 +1419,210 @@
 
 ## 高斯泼溅与新视角合成
 
+### [GSIP-QA: Gaussian Structural Information Perception for No-Reference 3D Gaussian Splatting Quality Assessment](https://arxiv.org/abs/2612.21627)
+
+**作者**: Ruijie Sun, Jian Xiong, Mingkai Chen
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21627)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Graft: Scaling Gaussian Splatting Training through Gradient Factorization](https://arxiv.org/abs/2612.28181)
+
+**作者**: Sungju Kim, Seongtae Bang, Minho Kim, Jeasuk Woo, Daehoon Kim
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28181)
+
+**代码**: 「代码未公开」
+
+---
+
+### [InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images](https://arxiv.org/abs/2612.26194)
+
+**作者**: Chong Liu, Mingyu Xie, Yang Jia, Zhen Dong, Liying Wang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26194)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485)
+
+**作者**: Tao Wang, He Wang, Liting Ma, Liang Qiao, Jingyu Peng, Yong Chen, Xiuquan Qiao
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26485)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](https://arxiv.org/abs/2612.26984)
+
+**作者**: Ziqi Li, Zilong Hu, Ruihan Hu, Ngai Wong, Runpeng Wang
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26984)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction](https://arxiv.org/abs/2612.23870)
+
+**作者**: Lin Chen, Yuhang Guo, Zhenyu Xia, Pengcheng Han, Shuhui Bu
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23870)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706)
+
+**作者**: Jianan Zou, Haihong Xiao, Jiayi Kong, Junhui Hou, Wenping Wang, Ying He
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24706) | [项目主页](https://elezou.github.io/PNFSurf/)
+
+**代码**: [GitHub](https://github.com/EleZou/PNFSurf)
+
+---
+
+### [CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing](https://arxiv.org/abs/2612.21286)
+
+**作者**: Jian Xu, Siyi Wu, Yi Li, Bingzhe Li, Sian Jin, Wei Niu, Sheng Di, Yuede Ji, Miao Yin
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21286)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification](https://arxiv.org/abs/2612.21400)
+
+**作者**: Yusong Qin, Lizheng Zu, Ruo Qi, Yue Cao, Linhui Dai, Yanshan Li
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21400)
+
+**代码**: [GitHub](https://github.com/qinqinzi779977/3DGS)
+
+---
+
+### [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](https://arxiv.org/abs/2612.21736)
+
+**作者**: Qinghua Zhang, Bing Li, Tong Jin, Haiguang Wang, Jingzheng Li, Sean Du, Wuqi Wang, Yunpeng Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21736) | [项目主页](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data)
+
+**代码**: [GitHub](https://github.com/Tsinghua9/RefSift-GS)
+
+---
+
+### [Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting](https://arxiv.org/abs/2612.19778)
+
+**作者**: Zhaopeng Ma, Yaning Zhang, Wanlong Yu, Yufan Zhang, Pu Wang, Jungang Yang, Longguang Wang, Yingqian Wang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19778)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR](https://arxiv.org/abs/2612.20292)
+
+**作者**: Eli Underwood, Tzofi Klinghoffer, Leslie M. Collins, Ramesh Raskar
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20292) | [项目主页](https://platogrt.github.io)
+
+**代码**: 「代码未公开」
+
+---
+
+### [AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes](https://arxiv.org/abs/2612.19983)
+
+**作者**: Qiyuan Shen, Chunxiang Wang, Ming Yang
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19983)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ROS-EVS: Reliable Off-Trajectory Supervision for Extrapolative View Synthesis for Autonomous Driving](https://arxiv.org/abs/2612.20007)
+
+**作者**: Miaoxin Shen, Yunong Mao, Lei He
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20007)
+
+**代码**: 「代码未公开」
+
+---
+
+### [3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction](https://arxiv.org/abs/2612.18033)
+
+**作者**: Janghyun Kim, Minseong Kweon, Ukcheol Shin, Jinsun Park
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18033) | [项目主页](https://janghyun41.github.io/3D-GIFs)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting](https://arxiv.org/abs/2612.18148)
+
+**作者**: Longzan Luo, Bin Cui, Xupeng Miao
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18148)
+
+**代码**: [GitHub](https://github.com/PKU-DAIR/PolySplat)
+
+---
+
+### [Photometric Stereo Prior Boosted Sparse Multi-View Stereo](https://arxiv.org/abs/2612.18683)
+
+**作者**: Jilong Zhang, Songyun Yang, Yufei Han, Zhanyu Ma, Heng Guo
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18683)
+
+**代码**: [GitHub](https://github.com/yangsongyun/icip2026)
+
+---
+
 ### [PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents](https://arxiv.org/abs/2612.17240)
 
 **作者**: Yuxuan Xue, Pradyumna YM, Margaret Kostyrko, Shaofeng Yin, Kai Xu, Gerard Pons-Moll, Haiwen Feng
@@ -1894,6 +2385,234 @@
 
 ## 动态、4D 与可交互物体
 
+### [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](https://arxiv.org/abs/2612.27727)
+
+**作者**: Vladislav Lomtev, Denys Nartsev, Marc Pollefeys, Xi Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27727)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](https://arxiv.org/abs/2612.27945)
+
+**作者**: Deliang Wang, Chenxu Zhang, Lei Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27945) | [项目主页](https://lllianggg.github.io/detailtune4d-project/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722)
+
+**作者**: Laura Neschen, Aymen Merrouche, Stefanie Wuhrer, Jean-Sébastien Franco
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28722)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009)
+
+**作者**: Pingping Cai, Guan-Ming Su
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29009)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675)
+
+**作者**: Yajiao Xiong, Youyu Luan, Xiaoyu Zhou, Dingwei Xian, Yongtao Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28675)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.27421)
+
+**作者**: Dae Yeol Lee, Birendra Kathariya, Tsung-Wei Huang, Guan-Ming Su, Peng Yin
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27421)
+
+**代码**: 「代码未公开」
+
+---
+
+### [JODY: Joint Dynamic Actor Graph and Scene Reconstruction](https://arxiv.org/abs/2612.24861)
+
+**作者**: Filippo Ghilotti, Lili Gao, Julian Ost, Mario Bijelic, Felix Heide
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24861)
+
+**代码**: 「代码未公开」
+
+---
+
+### [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](https://arxiv.org/abs/2612.25372)
+
+**作者**: Hairong Yin, Srujan Deolasee, Jonathan Huang, Raymond A. Yeh
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25372)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction](https://arxiv.org/abs/2612.25425)
+
+**作者**: Yunze Wei, Lily Goli, Alec Jacobson
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25425) | [项目主页](https://momo-4d.github.io)
+
+**代码**: [GitHub](https://github.com/lulu-yunze/MoMo)
+
+---
+
+### [StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos](https://arxiv.org/abs/2612.24275)
+
+**作者**: Zitong Huang, Ziwei Chen, Jinbao Wang, Feng Zheng
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24275)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437)
+
+**作者**: Yunqi Gao, Zhanfeng Liao, Jiajun Zhang, Guoqing Zheng, Wei Min, Leyuan Liu, Yebin Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21437)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](https://arxiv.org/abs/2612.22300)
+
+**作者**: Tao Cheng, Xingxuan Li, Yuanhang Lei, Weiran Shi, Minghao Feng, Zesong Yang, Hujun Bao, Zhaopeng Cui
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22300) | [项目主页](https://zju3dv.github.io/PoseSpecGS/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](https://arxiv.org/abs/2612.22321)
+
+**作者**: Mahtab Dahaghin, David Svitov, Alessio Del Bue, Vittorio Murino, Bodo Rosenhahn
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22321) | [项目主页](https://mahtaabdn.github.io/damn-gs-page/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction](https://arxiv.org/abs/2612.22443)
+
+**作者**: Lei Yang, Yingchen Tian, Li Wang, Ziying Song, Shaoqing Xu, Haibao Yu, Jiahuan Zhang, Kaicheng Yu, Chen Lv
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22443) | [项目主页](https://yanglei18.github.io/COG4D-project/)
+
+**代码**: [GitHub](https://github.com/yanglei18/COG4D)
+
+---
+
+### [Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.23390)
+
+**作者**: Birendra Kathariya, Tsung-Wei Huang, Dae Yeol Lee, Fangjun Pu, Guan-Ming Su, Peng Yin, Gary J. Sullivan
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23390)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors](https://arxiv.org/abs/2612.23448)
+
+**作者**: Zhiyin Qian, Siwei Zhang, Bharat Lal Bhatnagar, Federica Bogo, Siyu Tang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23448) | [项目主页](https://mikeqzy.github.io/CHASER)
+
+**代码**: 「代码未公开」
+
+---
+
+### [High-Speed Human Reconstruction with Events and Frames](https://arxiv.org/abs/2612.20969)
+
+**作者**: Samuel Francis Wallace, Roberto Pellerito, Davide Scaramuzza
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20969)
+
+**代码**: [GitHub](https://github.com/uzh-rpg/EHR)
+
+---
+
+### [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](https://arxiv.org/abs/2612.18343)
+
+**作者**: Fengyi Chen, Zhitao Wang, Ziheng Ji, Feng Qiu, Wenguo Hou, Xiaoran Wang, Ming Yang, Tong Qin
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18343) | [项目主页](https://mlpchenxl.github.io/risc-3d/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation](https://arxiv.org/abs/2612.17894)
+
+**作者**: Tung Phan-Minh, Yunhao Ba, Hongyu Xu, Eric M. Wolff, Benjamin Snyder
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17894)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948)
 
 **作者**: Bainian Liu, Haomin Li, Fangxin Liu, Bowen Zhu, Zongwu Wang, Chenyang Guan, Li Jiang, Haibing Guan
@@ -2617,6 +3336,66 @@
 
 ## 度量深度、SLAM 与建图
 
+### [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099)
+
+**作者**: Yunpeng Zhou, Hsin-Ying Lee, Meng Tang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28099)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163)
+
+**作者**: Seunghan Paek, Sung Rok Kwon, Juyong Jeong, Jong-Il Park
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26163)
+
+**代码**: 「代码未公开」
+
+---
+
+### [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560)
+
+**作者**: Chunyu Dou, Yifei Yu, Tengfei Wang, Zongqian Zhan, Xin Wang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24560) | [项目主页](https://on-the-fly-s3d.pages.dev/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction](https://arxiv.org/abs/2612.17681)
+
+**作者**: Tommaso Nanni, Marc Pollefeys, Sunghwan Hong
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17681)
+
+**代码**: 「代码未公开」
+
+---
+
+### [VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces](https://arxiv.org/abs/2612.20533)
+
+**作者**: Dongdong Bai, Tiantian Liu, Junyu Liu, Jupeng Luo, Chang Liu, Tianyu Huang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20533)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [LG-MVSNet: Local Geometry-Guided Distribution Transport for Multi-View Stereo](https://arxiv.org/abs/2612.16250)
 
 **作者**: Kaiqiang Xiong, Zhaosheng Wang, Wei Shan, Huachen Gao, Maoqing Yao
@@ -2935,6 +3714,30 @@
 
 
 ## 场景生成与增量重建
+
+### [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054)
+
+**作者**: Leo Keber, Matthias Nießner, Yu Chi
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29054) | [项目主页](https://leokeber.github.io/projects/SceneRoll/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DeltaTwin-GS for Rate-Constrained Updates to 3D Gaussian Digital Twins](https://arxiv.org/abs/2612.25479)
+
+**作者**: Jaroslav Venjarski, Gregor Rozinaj, Marek Vančo, Šimon Tibenský
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25479)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds](https://arxiv.org/abs/2612.06631)
 

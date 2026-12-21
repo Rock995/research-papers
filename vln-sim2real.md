@@ -2,13 +2,168 @@
 
 [← 返回目录](./README.md)
 
-共 110 篇论文 / 110 papers in total
+共 145 篇论文 / 145 papers in total
 
 ---
 
 
-
 ## 语言导航与空中 VLN
+
+### [FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation](https://arxiv.org/abs/2612.28974)
+
+**作者**: Tengteng Zhu, Can Liu, Feng Liang, Wen Xiaolin, Kai Yin, Hao Wang, Yong Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28974)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments](https://arxiv.org/abs/2612.28726)
+
+**作者**: Mengyang Li, Shengmin Song, Youquan Liu, Wenhui Wei, Alan Liang, Yu Yang, Runnan Chen, Yuexin Ma
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28726) | [项目主页](https://rac-nav.github.io/)
+
+**代码**: [GitHub](https://github.com/SII-ESILab/RAC-Nav)
+
+---
+
+### [DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)
+
+**作者**: Manabu Endo, Yuta Koda, Norio Nagatsuka
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28140)
+
+**代码**: 「代码未公开」
+
+---
+
+### [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](https://arxiv.org/abs/2612.18284)
+
+**作者**: Yuhan Xiao, Kangjie Zhou, Chenghao Shi, Hui Zhang, Changxi Cheng, Zhaosheng Wang, Wei Shan, Maoqing Yao, Huimin Lu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18284) | [项目主页](https://genie-universal-algorithm.github.io/TERN/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework](https://arxiv.org/abs/2612.22279)
+
+**作者**: Lin Zhao, Xiangxian Li, Yang Gu, Anran Lu, Yawen Zheng, Haiyan Li, Juan Liu, Yulong Bian, Di Huang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22279)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428)
+
+**作者**: Liang Su, Zining Wang, Xinhua Lai, Jungang Xu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22428)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation](https://arxiv.org/abs/2612.22486)
+
+**作者**: Zejun Wei, Jiehao Luo, Jintao Cheng, Shiyang Chen, Weiqi Wang, Bohan Guo, Jianyuan Ni, Xiaoyu Tang
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22486)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732)
+
+**作者**: Jiahang Liu, Tianyu Xu, Wenbo Cui, Renshuo Chi, Zhiyong Wang, Lu Yue, Minghan Li, Jiawei Chen, Ruochen Xu, Zhizheng Zhang, He Wang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20732)
+
+**代码**: 「代码未公开」
+
+---
+
+### [IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity](https://arxiv.org/abs/2612.20084)
+
+**作者**: Yu Liu, Bosijin Zhang, Hubert Lim, Xu Liu, Xida Liu, Manni Cui, Zhouhui Lian
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20084) | [项目主页](https://valyentinee.github.io/IndoorUAV-v2/)
+
+**代码**: [GitHub](https://github.com/valyentinee/IndoorUAV-v2)
+
+---
+
+### [ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.17877)
+
+**作者**: Luxia Ai, Haopeng Chen, Wenbing Tao
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17877)
+
+**代码**: 「代码未公开」
+
+---
+
+### [HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation](https://arxiv.org/abs/2612.18017)
+
+**作者**: Mingyang Bi, Weiye Zhu, Runnan Lu, Hao Zheng, Feng Zheng
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18017)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ST2Nav: Learning Spatio-Temporal Relations for Topological Vision-and-Language Navigation](https://arxiv.org/abs/2612.18219)
+
+**作者**: Jiankun Peng, Yuechuan Ma, Xinghao Chen, Jufeng Yang, Jing Han, Ming Gao, Jianyuan Guo
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18219)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation](https://arxiv.org/abs/2612.18229)
+
+**作者**: Jiankun Peng, Yuechuan Ma, Minjing Dong, Jing Han, Jufeng Yang, Ming Gao, Jianyuan Guo
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18229)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)
 
@@ -564,6 +719,90 @@
 
 ## 空间记忆、通行与自我中心推理
 
+### [ATHENA: A Task-agnostic Harness for Embodied Navigation Agents](https://arxiv.org/abs/2612.27944)
+
+**作者**: Zeyuan Yang, Jacob Krantz, Zhiheng Li, Zhenghao Peng, Shibo Zhao, Chuang Gan, Chen Feng, Yunsheng Tian
+
+**日期**: 2026-12-18
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27944)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](https://arxiv.org/abs/2612.28129)
+
+**作者**: Yuanfeng Hu, Zeyi Liu, Zixuan Chen, Jing Zhou, Keke Huang, Chunhua Yang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28129)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation](https://arxiv.org/abs/2612.18237)
+
+**作者**: Kaibo Jin, Yun Pei, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, Sheng Ao
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18237) | [项目主页](https://kaibooo.github.io/SAFARI/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation](https://arxiv.org/abs/2612.26544)
+
+**作者**: Xander Yap, Boyang Sun, Esteban Padilla-Cerdio, Sunghwan Hong, Marc Pollefeys, Hermann Blum, Zuria Bauer
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26544)
+
+**代码**: 「代码未公开」
+
+---
+
+### [End-to-End Test-Time Training for Object Navigation](https://arxiv.org/abs/2612.27496)
+
+**作者**: Xinhao Li, Hanrong Ye, Yukang Chen, Pavlo Molchanov, Jan Kautz, Sifei Liu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27496)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation](https://arxiv.org/abs/2612.27440)
+
+**作者**: Wei Liu, Jianyang Tang, Leia Stirling
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27440)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Alpaca: An Interactive Platform for Social Robot Navigation](https://arxiv.org/abs/2612.17737)
+
+**作者**: Pranav Goyal, Jiamu Liu, Andrew Stratton, Tisha Jain, Christoforos Mavrogiannis
+
+**日期**: 2026-12-10
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17737) | [项目主页](https://alpacarobot2026.github.io)
+
+**代码**: [GitHub](https://github.com/alpacarobot2026/alpaca_ws)
+
+---
+
 ### [PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation](https://arxiv.org/abs/2612.14496)
 
 **作者**: Mingjie Han, Tongyun Li, Mingyang Yin, Hanzhe Yao, Jiaao Yu, Yang Gao, Yang Li
@@ -886,8 +1125,140 @@
 **代码**: 「代码未公开」
 ---
 
+### [When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2](https://arxiv.org/abs/2612.29172)
+
+**作者**: Brian Fitzpatrick, Noorbakhsh Amiri Golilarz, Soroush Korivand
+
+**日期**: 2026-10-08
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29172)
+
+**代码**: [GitHub](https://github.com/bfitz-research/incomplete-map-navigation-lvlm)
+
+---
+
 
 ## Sim2Real、仿真审计与数据采集
+
+### [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045)
+
+**作者**: Zeyu Jiang, Xinhao Liu, Yubin Kuang, Yunsheng Tian, Jiayuan Mao, Jitendra Malik, Chen Feng
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25045) | [项目主页](https://navmoments.github.io)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265)
+
+**作者**: Jingchen Nie, Ningyue Wang, Rongjin Zheng, Guangqi Jiang, Yuxuan Xu, Kunqi Xu, Mengdi Xu, Mingyu Ding, Xueyan Zou
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28265) | [项目主页](https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/)
+
+**代码**: [GitHub](https://github.com/zhojyu/nedo)
+
+---
+
+### [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)
+
+**作者**: Erwin Coumans, Eric Heiden, Stan Birchfield
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29337)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)
+
+**作者**: Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, Yunze Liu, Jing Wang, Yunong Liu, Peter Yichen Chen, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26114) | [项目主页](https://jin-cao-tma.github.io/narcissus/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.23888)
+
+**作者**: Sunshine Jiang, Shuo Cheng, Francois Robert Hogan, Matthew Chang, Tingfan Wu, Jitendra Malik, Karen Liu, Nur Muhammad Mahi Shafiullah, Akash Sharma
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23888) | [项目主页](https://xinyunsunshine.github.io/INVAR/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930)
+
+**作者**: InSpatio Team, Bo Xu, Buqing Nie, Chupeng Liu, Guofeng Zhang, Haomin Liu, Haoyang Li, Haoyu Ji, Heng Zhang, Jialin Liu, Miaoyue Wang, Nan Wang, Qianfan Shen, Shuang Chen, Weijian Xie, Yantong Hao, Yicheng Zhu, Yifu Wang, Yinchen Tian, Yuhang Chen, Zihao Yuan
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21930)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497)
+
+**作者**: Lei Zhang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20497)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806)
+
+**作者**: Minahil Raza, Yunsen Xing, Muhammed Gohar Javed, Joni Pajarinen
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17806)
+
+**代码**: 「代码未公开」
+
+---
+
+### [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550)
+
+**作者**: Yueci Deng, Junhui Chen, Yulong Wu, Menghong Xie, Yang Ju, Tao Wang, Siyuan Chen, Chen Ma, Keqi Ye, Zihao Yang, LiZhe Chen, Jian Chen, Jietao Chen, Lihao Zheng, Yunxin Tai, Yanjun Wei, Sheng Xu, Muzi Wang, Jiadong Lin, Wenda Shi, Xudong Han, Chen Yang, Chunhui Wen, Ruiyi Zhao, Ruixiang Wang, Zhen Yang, Ruixin Wu, Fengkai Liu, Chengkun Li, Kecheng Li, Ruixin Jin, Guiliang Liu, Kui Jia
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18550)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views](https://arxiv.org/abs/2612.19403)
+
+**作者**: Ruiping Liu, Wenjun Zhan, Moyang Li, Peter Seungjune Lee, Silas Gramlich, Qian Yin, Shaofang Quan, Shiyao Li, Junwei Zheng, Jieneng Chen, Kunyu Peng, Katja Mombaur, Daniel Barath, Rainer Stiefelhagen
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19403)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments](https://arxiv.org/abs/2612.16268)
 
@@ -1285,6 +1656,54 @@
 
 
 ## 足式、轮腿与人形移动操作
+
+### [NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning](https://arxiv.org/abs/2612.24029)
+
+**作者**: Jiayi Zeng, Hao Su, Bingran Chen, Yuehao Huang, Kai Tang, Zonghui Hua, Xiaoman Wang, Yong Liu, Jiajun Lv
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24029) | [项目主页](https://navdata.pages.dev/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion](https://arxiv.org/abs/2612.23745)
+
+**作者**: Shengqian Chen, Zijie Zhao, Jifan Liu, Xiaoxu Wang, En Wang, Zhonghong Ye, Yuanheng Zhu, Dongbin Zhao, Guoxiong Wu, Chenfei Wang, Yifei Zhan
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23745)
+
+**代码**: 「代码未公开」
+
+---
+
+### [BENI Parkour: Depth-Based Obstacle Crossing for a Wheel-Legged Robot](https://arxiv.org/abs/2612.19655)
+
+**作者**: Xuerui Wang, Bingyixuan Dong
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19655) | [项目主页](https://huggingface.co/spaces/XueruiWang/beni-parkour)
+
+**代码**: [GitHub](https://github.com/Xuerui-Wang-oss/BENI_PARKOUR)
+
+---
+
+### [3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion](https://arxiv.org/abs/2612.19342)
+
+**作者**: Beichen Wang, Chujiang Wu, Yuen-Hei Yeung, Tong Xu, Xuesu Xiao
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19342)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Learning Visual Navigation Policies through Differentiable Motion Prediction](https://arxiv.org/abs/2612.04842)
 

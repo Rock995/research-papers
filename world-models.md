@@ -2,13 +2,816 @@
 
 [← 返回目录](./README.md)
 
-共 411 篇论文 / 411 papers in total
+共 514 篇论文 / 514 papers in total
 
 ---
 
 
-
 ## 驾驶世界模型与闭环规划
+
+### [JEPA-SIM: Render-Free Closed-Loop Driving Simulation](https://arxiv.org/abs/2612.27831)
+
+**作者**: Linqi Yang, Shengyi Chen, Mantang Guo, Xiaozhi Chen
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27831) | [项目主页](https://zyt-aim.github.io/jepa-sim/)
+
+**代码**: [GitHub](https://github.com/ZYT-AIM/jepa-sim)
+
+---
+
+### [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367)
+
+**作者**: Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29367) | [项目主页](https://zsh2000.github.io/dangerworld/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving](https://arxiv.org/abs/2612.28461)
+
+**作者**: Jinlong Wang, Yuang Jia, Junhong Lin, Linhui Wang, Siyuan Lu, Yaoyi Li, Lin Cheng, Wei Gao
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28461)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375)
+
+**作者**: Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29375)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983)
+
+**作者**: Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang, Zeyuan Ding, Yi Zhang, Yuhang Huang, Lingfeng Tan, Junwei Liao, Zebin Huang, Wei Li, Ke Cheng, Han Dong, Yijie Tang, Yong Dai, Jian Tang, Xiaozhu Ju
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28983) | [项目主页](https://zoushilong1024.github.io/Pelican-Sim2.0/)
+
+**代码**: [GitHub](https://github.com/Open-X-Humanoid/Pelican-Sim2.0)
+
+---
+
+### [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590)
+
+**作者**: Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, Yaokun Li, Zidong Wang, Jihai Zhang, Yunyi Li, Xingyu Lai, Bolun Wang, Zexiang Liu, Yuzhong Wu, Fei Kang, Mengyin An, Hua Xue, Boyi Jiang, Yaohui Wang, Yang Liu, Yangguang Li
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28590) | [项目主页](https://unia0735.github.io/roboforcing)
+
+**代码**: [GitHub](https://github.com/UNIA0735/roboforcing-code)
+
+---
+
+### [End-to-End Driving via Decoupled Camera-LiDAR World Modeling](https://arxiv.org/abs/2612.28093)
+
+**作者**: Mengxu Ma
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28093)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models](https://arxiv.org/abs/2612.28387)
+
+**作者**: Ying Chai, Chenghong Li, Yu Li, Rong Zhang, Yushuo Chen, Kaida Shi, Wei Min, Yebin Liu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28387) | [项目主页](https://chaiying1.github.io/projects/GAF-WAM/)
+
+**代码**: [GitHub](https://github.com/ChaiYing1/GAF_WAM)
+
+---
+
+### [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](https://arxiv.org/abs/2612.28519)
+
+**作者**: Xin Wen, Jiahua Ma, Wangxin Liu, Ruimao Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28519)
+
+**代码**: 「代码未公开」
+
+---
+
+### [A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528)
+
+**作者**: Jin Li, Yijun Shen, Mingxi Huang, Boyao Yang, Jingheng Ma, Zhiwei Yu, Sen Cui, Changshui Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28528) | [项目主页](https://jinnnn.dev/a2-jepa/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Decoupled Latent Dynamics for Reconstruction-Free World Models](https://arxiv.org/abs/2612.28582)
+
+**作者**: Jiahua Ma, Qibin Hu, Yiran Qin, Xuyang Li, Wangxin Liu, Yulan Guo, Ruimao Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28582)
+
+**代码**: 「代码未公开」
+
+---
+
+### [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804)
+
+**作者**: Zinan Liu, Zhaolin Men, Chengbo Yan, Qiutian Li, Yawei Li, Cheston Tan, Lin Wang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28804) | [项目主页](https://empactlab.github.io/SpikeWAM)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Imitative Autonomous Play for Robotic World Model Data Collection](https://arxiv.org/abs/2612.29261)
+
+**作者**: Albert J. Zhai, Huang Huang, Yide Shentu, Philipp Wu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29261) | [项目主页](https://ajzhai.github.io/imitative-auto-play/)
+
+**代码**: [GitHub](https://github.com/ajzhai/imitative-auto-play)
+
+---
+
+### [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)
+
+**作者**: Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Daquan Zhou
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29342) | [项目主页](https://dagroup-pku.github.io/SwiftWAM/)
+
+**代码**: [GitHub](https://github.com/DAGroup-PKU/SwiftWAM)
+
+---
+
+### [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)
+
+**作者**: Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee, Todd C. Hollon, Chiao Liu, Barbara De Salvo, Jieyu Lin
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29441)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191)
+
+**作者**: Jai Bardhan, Elizaveta Isianova, Josef Sivic, Vladimir Petrik
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29191) | [项目主页](https://jaibardhan.com/dualwm/)
+
+**代码**: [GitHub](https://github.com/Jai2500/dualwm)
+
+---
+
+### [UniPLM: Unified Physical Language Model for Autonomous Driving](https://arxiv.org/abs/2612.28074)
+
+**作者**: Weixuan Qiao, Zichao Dong, Xiaolu Liu, Xin Zhan, Junbo Chen, Jianke Zhu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28074)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)
+
+**作者**: Chihiro Noguchi, Takaki Yamamoto
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28250)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving](https://arxiv.org/abs/2612.28405)
+
+**作者**: Daniel Jost, Luca Paparusso, Jörg Wagner, Anna Rothenhäusler, Raghu Rajan, Joschka Bödecker
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28405)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604)
+
+**作者**: Ke Guo, Chen Lv
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28604)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Tail2Drive: A Collaborative Benchmark for Long-Tail Driving](https://arxiv.org/abs/2612.29206)
+
+**作者**: Éloi Zablocki, Elias Ramzi, Ellington Kirby, Amaia Cardiel, Monika Wysoczanska, Alexandre Boulch, Andrei Bursuc, Matthieu Cord
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29206) | [项目主页](https://valeoai.github.io/tail2drive)
+
+**代码**: [GitHub](https://github.com/valeoai/tail2drive)
+
+---
+
+### [Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving](https://arxiv.org/abs/2612.29249)
+
+**作者**: Yuxiao Chen, Maximilian Igl, Peter Karkus, Alexander Naumann, Jef Packer, Bertrand Douillard, Michael Watson, Lan Feng, Boris Ivanovic, Marco Pavone
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29249)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](https://arxiv.org/abs/2612.29442)
+
+**作者**: Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li, Dingkang Liang, Xiang Bai
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29442)
+
+**代码**: [GitHub](https://github.com/H-EmbodVis/DriveMirror)
+
+---
+
+### [UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation](https://arxiv.org/abs/2612.20349)
+
+**作者**: Ziang Cui, Zichuan Zhang, Jiagang Zhu, Ang Li, Tingdong Yu, Guosheng Zhao, Chaojun Ni, Xiaofeng Wang, Jiming Mao, Guan Huang, Weilong Hu, Xiansong Fei, Xiaoqi Jiang, Xue Xia, Zheng Zhu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20349)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)
+
+**作者**: Qin Zhao, Haobo Li, Yanhong Zeng, Xinyang Wang, Zeyu Lou, Yujun Shen, Bo Dai
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26425)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008)
+
+**作者**: Zonghui Hua, Hao Su, Yuehao Huang, Jingke Wang, Xiaoman Wang, Yong Liu, Jiajun Lv
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26008) | [项目主页](https://laronav.github.io/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)
+
+**作者**: Zhinan Yu, Yuhang Huang, Yijie Tang, Xuan Lv, Zhiyuan Yu, Junyan Xu, Zheng Qin, Jiazhao Zhang, Yongjun Wang, Renjiao Yi, Chenyang Zhu, Ruizhen Hu, Kai xu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26488)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Sampling-Based Motion Replanning for End-to-End Autonomous Driving](https://arxiv.org/abs/2612.26754)
+
+**作者**: Yuhong Jiang, Junzhi Zhang, Shijie Zhao, Xinhan Li, Chengkun He, Ruihai Ma
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26754)
+
+**代码**: 「代码未公开」
+
+---
+
+### [FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving](https://arxiv.org/abs/2612.27577)
+
+**作者**: Mona Mirzaie, Julie Stephany Berrio-Perez, Bodo Rosenhahn
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27577)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models](https://arxiv.org/abs/2612.25437)
+
+**作者**: Efstathios Karypidis, Eloi Zablocki, Alexandre Boulch, Andrei Bursuc, Nikos Komodakis, Matthieu Cord, Spyros Gidaris
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25437)
+
+**代码**: [GitHub](https://github.com/Sta8is/LaDrive)
+
+---
+
+### [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933)
+
+**作者**: Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao, Wei Feng, Yuhan Guo, Haoyi Jiang, Yu Zhong, Wenkang Hu, Jiawei Li, Yiwei Jin, Sicheng Yu, Mengao Zhao, Ziang Li, Chaodong Huang, Hongyu Xie, Xinjie Wang, Sen Wang, Mengchen Ma, Zihao Chen, Zhengmao Sun, Kun Wu, Haoran Wang, Jinchuan Zhang, Wei Xu, Ruigang Yang, Liu Liu, Zhizhong Su
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24933)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](https://arxiv.org/abs/2612.20225)
+
+**作者**: Jonathan Gallagher
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20225)
+
+**代码**: 「代码未公开」
+
+---
+
+### [When to Observe Again: Adaptive Execution Horizons for World Action Models](https://arxiv.org/abs/2612.24268)
+
+**作者**: Xinyu Shao, Xiu Li
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24268)
+
+**代码**: 「代码未公开」
+
+---
+
+### [CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](https://arxiv.org/abs/2612.24422)
+
+**作者**: Yilun Wu, Yunjian Zhang, Aobo Li, Mu-Jiang-Shan Wang, Mikael Gidlund, Hong-Yu An
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24422)
+
+**代码**: 「代码未公开」
+
+---
+
+### [BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011)
+
+**作者**: Roni Goldshmidt, Yossi Kindi, Hamish Scott, Lorenzo Niccolini
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25011)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955)
+
+**作者**: Deqing Liu, Yinfeng Gao, Xueyi Liu, Yiqing Zhang, Xun Yang, Wenxin Wen, Zichong Gu, Dong Pan, Ningyu Che, Jie Ling, Qiankun Yu, Qichao Zhang, Dongbin Zhao
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17955)
+
+**代码**: 「代码未公开」
+
+---
+
+### [KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners](https://arxiv.org/abs/2612.22782)
+
+**作者**: Lechen Hu, Zhengxian Chen, Maolin Wang, Maoyuan Li, Zhirong Liang, Mingxuan Zhang, Jun Li
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22782)
+
+**代码**: [GitHub](https://github.com/lechenh/KKT-Driving)
+
+---
+
+### [Policy-Conditioned Future-Failure Monitoring for Learned Driving Policies in Vulnerable Road User Interactions](https://arxiv.org/abs/2612.24487)
+
+**作者**: Willams de Lima Costa, João Marcelo Xavier Natário Teixeira, Veronica Teichrieb
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24487)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753)
+
+**作者**: Yuanbiao Cao, Siying Li, Yujia Zhao, Tong Nie, Xiaocong Zhao, Jie Sun, Peng Hang, Jian Sun, Haotian Shi
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24753)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios](https://arxiv.org/abs/2612.25028)
+
+**作者**: Fabian Konstantinidis, Moritz Sackmann, Oliver De Candido, Ulrich Hofmann, Jörn Thielecke, Wolfgang Utschick
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25028)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.25046)
+
+**作者**: Fabian Konstantinidis, Moritz Sackmann, Ulrich Hofmann, Christoph Stiller
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.25046)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution](https://arxiv.org/abs/2612.24279)
+
+**作者**: Weicheng Zheng, Qiao Sun, Bin Zhang, Baoyun Wang, Wenbo Wang, Fei Su, Yin Zhou, Hang Zhao
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24279)
+
+**代码**: [GitHub](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)
+
+---
+
+### [NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation](https://arxiv.org/abs/2612.24126)
+
+**作者**: Mariia Gladkova, Jens Petersen, Shashanka Venkataramanan, Davide Abati, Daniel Cremers, Amirhossein Habibian
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24126)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space](https://arxiv.org/abs/2612.22137)
+
+**作者**: Sibing Yang, Haoang Lu, Zhenye Wang, Junnan Qi, Jianbo Zhao, Jie Cheng
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22137)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746)
+
+**作者**: Dongxu Wei, Minqing Huang, Tingguang Zhou, Hangning Zhou, Feiyang Tan, Mu Yang, Peidong Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22746)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving](https://arxiv.org/abs/2612.22613)
+
+**作者**: Zhenjie Yang, Xinqi Wang, Haochen Tian, Caojun Wang, Shaofeng Zhang, Xiaosong Jia
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22613) | [项目主页](https://driversi.github.io/)
+
+**代码**: [GitHub](https://github.com/DriveRSI/DriveRSI)
+
+---
+
+### [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](https://arxiv.org/abs/2612.21260)
+
+**作者**: Zihan Jin, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21260) | [项目主页](https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD)
+
+**代码**: [GitHub](https://github.com/Zihan-Zoe/PreplayWM)
+
+---
+
+### [Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models](https://arxiv.org/abs/2612.22322)
+
+**作者**: Zihao Ren, Shuyuan Zhu, Feiyu Chen, Yajun Qiu, Jinyu Qiu, Jiamu Hu, Zihao Wang, Wanmin Wu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22322)
+
+**代码**: [GitHub](https://github.com/rzh-98/planning-from-imitation)
+
+---
+
+### [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331)
+
+**作者**: Menghao Yin, Jiaju Yin, Ke Zhang, Kangye Ji, Zhenhui Zhang, Taoguang Dai, Xiyue Dong, Renjing Xu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22331)
+
+**代码**: 「代码未公开」
+
+---
+
+### [RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation](https://arxiv.org/abs/2612.23210)
+
+**作者**: Penglin Li, Weihang Li, Wanli Ma, Qizhen Ying, Yuan Feng, Brian Sheil, Guangming Wang, Benjamin Busam
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23210) | [项目主页](https://cnlintum.github.io/RoboWorld4D/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WindowWorld0: The Interface Between Video Prediction and Robot Control](https://arxiv.org/abs/2612.22650)
+
+**作者**: Bingye Chen, Hao Dong, Hongfei Niu, Houlong Xiong, Naiting Zhong, Peisen Jia, Qian Zhu, Ran Cheng, Travis Davies, Wenqun Wang, Xinyi Xie, Xiuxiu Zhang, Yiyu Ren, Youchao Zhang, Youzhang He, Zechen Wang, Zhenqi Qiu, Ziyang Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22650)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.21380)
+
+**作者**: Xiangyu Huang, Zhenlin Hua, Qiaoan Shen, Han Zhou, Shounak Sural, Ragunathan Rajkumar
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21380) | [项目主页](https://drivedistill.github.io/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Reins: Agentic Autonomous Driving](https://arxiv.org/abs/2612.22840)
+
+**作者**: Ellington Kirby, Elias Ramzi, Éloi Zablocki, Monika Wysoczanska, Amaia Cardiel, Andrei Bursuc, Alexandre Boulch
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22840) | [项目主页](https://valeoai.github.io/Reins/)
+
+**代码**: [GitHub](https://github.com/valeoai/Reins)
+
+---
+
+### [Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving](https://arxiv.org/abs/2612.23374)
+
+**作者**: Zhijie Qiao, Xiangzhong Ye, Kunda Yang, Jiawei Wang, Henry X. Liu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23374) | [项目主页](https://michigan-traffic-lab.github.io/Argonaut/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [PRE-ACT+: Anticipating Accidents with Continuous Risk Supervision](https://arxiv.org/abs/2612.22654)
+
+**作者**: Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22654)
+
+**代码**: [GitHub](https://github.com/giddyyupp/PRE-ACT-plus)
+
+---
+
+### [Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error](https://arxiv.org/abs/2612.20678)
+
+**作者**: Tianyi Yang, Jiazhe Wang, Jianyun Xu
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20678)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DuplexWAM: Memory Deserves Its Own Expert in World Action Models](https://arxiv.org/abs/2612.20826)
+
+**作者**: Xinyu Wang, Yuzhuo Chen, Huafeng Shi, Yucheng Wang, Ruicheng Zhang, Zexuan Yan, Yinhan Zhang, Jiahang Tu, Yikun Miao, Songlin Tang, Yulong Xu, Teng Xi, Guoxin Zhang, Pengfei Wan, Yue Ma
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20826)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875)
+
+**作者**: Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue, Ziming Zhao
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20875)
+
+**代码**: 「代码未公开」
+
+---
+
+### [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000)
+
+**作者**: Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang, Yanrui Liu, Li Zhang, Dongfu Yin
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21000)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models](https://arxiv.org/abs/2612.20149)
+
+**作者**: Shilong Xiang, Kevin Zhang, Zirui Zhang, Yibin Wang, Ruoshi Liu, Chengzhi Mao
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20149)
+
+**代码**: 「代码未公开」
+
+---
+
+### [LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning](https://arxiv.org/abs/2612.19749)
+
+**作者**: Miaomiao Dai, Yijie Liao, Siyuan Li, Ziyu Xu
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19749)
+
+**代码**: 「代码未公开」
+
+---
+
+### [How Much Diversity Is Enough? Behavioral Saturation in Reinforcement Learning for Driving Tasks](https://arxiv.org/abs/2612.19899)
+
+**作者**: Yanki Evliyaoglu, Yildiray Yildiz
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19899)
+
+**代码**: 「代码未公开」
+
+---
+
+### [ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis](https://arxiv.org/abs/2612.19520)
+
+**作者**: Yuan Ji, Ruihai Ma, Junzhi Zhang, Chen Lv
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19520)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models](https://arxiv.org/abs/2612.18243)
+
+**作者**: Zichen Ai, Shaobo Yang, Yuhao Sun, Hongtong Li, Ziyang Ma, Jiatong Du, Shixian Wang, Bin Fang
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18243)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](https://arxiv.org/abs/2612.19224)
+
+**作者**: Yican Zhao, Haoyu Liu, Ruizhe Wang, Bolin Yang, Miao Xu, Fuji Yang, Bingo Wing-Kuen Ling, Zelin Zang
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19224)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363)
+
+**作者**: Bhanuteja Vadlamudi, Aron Distelzweig, Faris Janjoš, Andreas Look
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19363)
+
+**代码**: 「代码未公开」
+
+---
+
+### [NAVSIMv2+: When Does LiDAR Help End-to-End Driving?](https://arxiv.org/abs/2612.18155)
+
+**作者**: Youngwan Jin, Junyong Lee, Daehan Kim, Seokhyeon Yoon, Yagiz Nalcakan
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18155) | [项目主页](https://thatnn-jin.github.io/navsimv2plus/)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126)
 
@@ -2070,8 +2873,296 @@
 **代码**: 「代码未公开」
 ---
 
+### [SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning](https://arxiv.org/abs/2612.28989)
+
+**作者**: Hasaan Ahmad, Gaojie Jin, Zeyu Fu, Si-Yuan Lu, Lu Yin, Lu Liu, Tianjin Huang
+
+**日期**: 2026-10-01
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28989)
+
+**代码**: [GitHub](https://github.com/ssrhaso/surveyor)
+
+---
+
 
 ## 操作、运动与多物理 WAM
+
+### [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)
+
+**作者**: Siyuan Yang, Ping He, Soheil Kolouri, Zhengzhong Tu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29141)
+
+**代码**: 「代码未公开」
+
+---
+
+### [EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939)
+
+**作者**: Shiqin Nie, Junyu Wu, Youyi Kou, Xiang Liu, Brian Qiu, Yinchen Tian, Baohua Yin, Jiajun Liu, Jingheng Ma, Shiji Zhou, Guocai Yao, Zhiwei Yu, Pengwei Wang, Zeyu Zhang, Zhaoxin Fan, Mengdi Xu, Miao Liu, TieLin Shi, Sen Cui, Changshui Zhang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26939)
+
+**代码**: 「代码未公开」
+
+---
+
+### [GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)
+
+**作者**: Jindi Lv, Junyi Bao, Chenxi Cheng, Peng Li, Guangqiang Wang, Yang Wang, Yun Ye, Xiaofeng Wang, Yuhao Zhou, Hongjie Wu, Chunlin Zhou, Jiancheng Lv, Guan Huang, Zheng Zhu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28160)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects](https://arxiv.org/abs/2612.28177)
+
+**作者**: Zhirui Sun, Qin Wan, Xulong Bai, Chubin Zhang, Jianan Wang, Yansong Tang
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28177) | [项目主页](https://sunzr25.github.io/GaeWAM/)
+
+**代码**: [GitHub](https://github.com/Sunzr25/gae_wam)
+
+---
+
+### [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870)
+
+**作者**: Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28870) | [项目主页](https://phystate.github.io/)
+
+**代码**: [GitHub](https://github.com/yuqunw/PhyState)
+
+---
+
+### [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998)
+
+**作者**: Chaojian Shi, Xulan Qiu, Hangxu Liu, Kaipeng Fang, Xuekun Jiang, Jinghao Yan, Jiafei Cao, Zhaoyang Lyu, Jiarong Xu, Yunsong Zhou
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24998)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models](https://arxiv.org/abs/2612.26898)
+
+**作者**: Xuan Lv, Yuhang Huang, Junyan Xu, Yijie Tang, Zhiyuan Yu, Zhinan Yu, Shilong Zou, Jiazhao Zhang, Xinwang Liu, Wei Chen, Renjiao Yi, Chenyang Zhu, Ruizhen Hu, Kai Xu
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.26898)
+
+**代码**: 「代码未公开」
+
+---
+
+### [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170)
+
+**作者**: Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27170) | [项目主页](https://haodong2000.github.io/L1FT)
+
+**代码**: [GitHub](https://github.com/adobe-research/ASimpleWAM)
+
+---
+
+### [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271)
+
+**作者**: Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, Haobo Li, Yanzhe Wu, Boyao Han, Evelyn Zhang, Junchao Huang, Junfeng Wu, Xinting Hu, Li Jiang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24271)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777)
+
+**作者**: Yiming Gong, Peter Schaldenbrand, Sandeep Zachariah, Kaihua Chen, Tarasha Khurana, Deva Ramanan
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24777)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836)
+
+**作者**: Junyan Wang, Zheyuan Liu, Bo Miao, Kangyi Ji, Qi Chen, Yang Bai, Bingzhang Hu, Xinyu Zhang, Feng Zheng, Anton van den Hengel, Dong Gong
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.24836) | [项目主页](https://artificer-ai-lab.github.io/AMiND/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](https://arxiv.org/abs/2612.23828)
+
+**作者**: Yajie Li, Bozhou Zhang, Chun Gu, Xiaofei Wei, Nan Song, Xiatian Zhu, Li Zhang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23828)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)
+
+**作者**: Ziyu Shan, Xiao Ma, Gaoyuan Wu, Dikai Liu, Yatian Pang, Lu Shi, Daquan Zhou, Ruihua Zhang, Duomin Wang, Ming-Yu Liu, Ziwei Wang
+
+**日期**: 2026-12-15
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.23913) | [项目主页](https://zyshan0929.github.io/Cosmos-Latent-Policy/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WAMU: Understanding How World Action Models Use Video Representations to Generalize](https://arxiv.org/abs/2612.21654)
+
+**作者**: Lishan Yang, Ruibiao Zhu, King Hang Wong, Chang Dong, Xiulin Cui, Lingqiao Liu, Feras Dayoub
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21654)
+
+**代码**: 「代码未公开」
+
+---
+
+### [WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403)
+
+**作者**: Jiahao Liu, Yupeng Zheng, Chaoyue Li, Yuhang Zheng, Zhongpu Xia, Haoran Li, Dongbin Zhao
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18403) | [项目主页](https://liujiahao2077.github.io/WorldMemory.github.io/)
+
+**代码**: [GitHub](https://github.com/liujiahao2077/WorldMemory)
+
+---
+
+### [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](https://arxiv.org/abs/2612.21728)
+
+**作者**: ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21728)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation](https://arxiv.org/abs/2612.22905)
+
+**作者**: Shin-Fang Chng, Hanwen Yang, Zirui Wang, Huangying Zhan, Yi Xu
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22905) | [项目主页](https://gtk-lab-sw.github.io/SpotlightWAM/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [$R^2$-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs](https://arxiv.org/abs/2612.20948)
+
+**作者**: Siting Wang, Huawei Ji, Cheng Deng, Minnan Pei, Xinyu Cui, Lei Ren, Kun Zhan, Yan Xie, Yuhui Wan, Haifeng Zhang, Jun Wang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20948)
+
+**代码**: 「代码未公开」
+
+---
+
+### [KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717)
+
+**作者**: Wenqi Jia, Sian Jin, Sheng Di, Miao Yin
+
+**日期**: 2026-12-12
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19717)
+
+**代码**: 「代码未公开」
+
+---
+
+### [σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models](https://arxiv.org/abs/2612.18007)
+
+**作者**: Lin Li, Song Jin, Long Chen, Haochen Shi, Jiaming Lei, Jiahui Li, Songchen Ma, Jun Xiao, Kwang-Ting Cheng
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18007)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](https://arxiv.org/abs/2612.18449)
+
+**作者**: Xiaoyang Liu, Xi Ye, Mengfei Xia, Jun Zhu
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18449)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://arxiv.org/abs/2612.18985)
+
+**作者**: Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang, Yaowei Li, Zihan Su, Yuming Li, Haoran Li, Xinyu Lian, Xiaoxiao Ma, Sihan Xu, Shuai Liu, Haoyang Huang, Zeyue Xue, Nan Duan, Xihui Liu
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18985) | [项目主页](https://waynejin0918.github.io/echo-roboworld-page/)
+
+**代码**: [GitHub](https://github.com/WayneJin0918/Echo-RoboWorld)
+
+---
+
+### [Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)
+
+**作者**: Howard Ji, Yang Zheng, Chongkai Gao, Boyang Deng, Yining Hong, Gordon Wetzstein, Leonidas Guibas
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19475) | [项目主页](https://lol-png.github.io/bri4dge/)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
 
@@ -2298,6 +3389,18 @@
 **链接**: [PDF](https://arxiv.org/pdf/2612.12528) | [项目主页](https://robbyant-research.github.io/VR4WAM)
 
 **代码**: [GitHub](https://github.com/robbyant-research/VR4WAM)
+
+---
+
+### [JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards](https://arxiv.org/abs/2612.19163)
+
+**作者**: Haichao Zhang, Yijiang Li, Shwai He, Van Thanh Le, Nuno Vasconcelos, Yun Fu
+
+**日期**: 2026-12-08
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.19163)
+
+**代码**: 「代码未公开」
 
 ---
 
@@ -3771,6 +4874,30 @@
 
 ## 诊断、安全与动力学探针
 
+### [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238)
+
+**作者**: Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29238) | [项目主页](https://openenvision.org/WorldAtlas)
+
+**代码**: [GitHub](https://github.com/OpenEnvision/WorldAtlas)
+
+---
+
+### [WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338)
+
+**作者**: Yupeng Tang
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.18338)
+
+**代码**: 「代码未公开」
+
+---
+
 ### [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](https://arxiv.org/abs/2612.14879)
 
 **作者**: Enrique Sanchez, Brais Martinez, Isma Hadji, Georgios Tzimiropoulos
@@ -4211,6 +5338,114 @@
 
 
 ## 加速、流式生成与规划算法
+
+### [AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/abs/2612.29449)
+
+**作者**: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29449) | [项目主页](https://yubel426.github.io/AMoMo)
+
+**代码**: [GitHub](https://github.com/Inception3D/AMoMo)
+
+---
+
+### [Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models](https://arxiv.org/abs/2612.27869)
+
+**作者**: Kenta Ito, Hideo Saito, Masashi Hatano
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27869)
+
+**代码**: 「代码未公开」
+
+---
+
+### [COMET: Compositional Memory for Temporally Consistent World Models](https://arxiv.org/abs/2612.28018)
+
+**作者**: Jing Gao, Wei Wang, Xuecheng Nie, Luoqi Liu
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.28018)
+
+**代码**: 「代码未公开」
+
+---
+
+### [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444)
+
+**作者**: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan
+
+**日期**: 2026-12-17
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.29444)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264)
+
+**作者**: Qi Zhu, Deyi Ji, Hanjie Xu, Jun Liao, Lingyu Lu, Haowei Wang, Siqi Li, Pei Liu, Kaiwen Zheng, Shuo Wang, Chengji Qiu, Shanwen Tan, Qiqi Wang, Yuxiang Xu, Xin Zhang, Zihao Xie, Jiale Yang, Yixiang Zhou, Dayi Zhu, Yifan Ye, Cheng Chen, Jiayi Ji, Shaofeng Zhang, Zhihang Zhong, Xue Yang, Yan Wang, Tianrun Chen
+
+**日期**: 2026-12-16
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.27264)
+
+**代码**: 「代码未公开」
+
+---
+
+### [From Pixels to Structure: Compact State-Space Memory for Video World Models](https://arxiv.org/abs/2612.21326)
+
+**作者**: Qinwei Ma, Meiqi Gu, Jingzhe Shi, Yinqi Lai, Hazel Yim-Hei Chan, Alex Lamb
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.21326)
+
+**代码**: 「代码未公开」
+
+---
+
+### [MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection](https://arxiv.org/abs/2612.22378)
+
+**作者**: Taiyo Shimada, Takahiro Nozaki
+
+**日期**: 2026-12-14
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.22378) | [项目主页](https://mras-wm.github.io/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [EvolveWM: Sustaining Continuous World State Evolution in World Models](https://arxiv.org/abs/2612.20739)
+
+**作者**: Junjie Yang, Yixuan Ding, Ruijie Quan, Yi Yang
+
+**日期**: 2026-12-13
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.20739) | [项目主页](https://sanity2023.github.io/EvolveWM_Webpage/)
+
+**代码**: 「代码未公开」
+
+---
+
+### [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://arxiv.org/abs/2612.17885)
+
+**作者**: Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang, Giuseppe Carenini
+
+**日期**: 2026-12-11
+
+**链接**: [PDF](https://arxiv.org/pdf/2612.17885)
+
+**代码**: 「代码未公开」
+
+---
 
 ### [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://arxiv.org/abs/2612.17284)
 
